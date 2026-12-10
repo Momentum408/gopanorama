@@ -558,3 +558,11 @@ textarea{resize:vertical}form .pill{justify-self:start}.form-status{font-size:13
     width: 48px;
   }
 }
+
+/* Logo intro: the logo film plays alone on a clean screen. Images, posters and
+   the landscape reel stay unloaded until app.js removes html.intro. */
+.mast{transition:background-color .8s ease}
+.mast>*,.hero-inner,#main>section:not(.hero),body>footer{transition:opacity .8s ease}
+html.intro body{overflow:hidden}
+html.intro .mast{background:#e2dbd0}
+html.intro :is(.mast>*,.hero-inner,#main>section:not(.hero),body>footer){opacity:0;visibility:hidden}

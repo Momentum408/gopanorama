@@ -13,6 +13,35 @@ let heroVisible = true;
 let loadTimer;
 let showingPhoto = false;
 
+// The logo film plays alone first. Until it ends (or fails, or the visitor
+// interacts), no images, posters or landscape footage are requested.
+let introPlaying = document.documentElement.classList.contains("intro");
+let introTimer = 0;
+function releaseMedia() {
+  all("[data-defer-src]").forEach(element => {
+    element.src = element.dataset.deferSrc;
+    delete element.dataset.deferSrc;
+  });
+  all("[data-defer-poster]").forEach(video => {
+    video.poster = video.dataset.deferPoster;
+    delete video.dataset.deferPoster;
+  });
+}
+function endIntro() {
+  if (!introPlaying) return;
+  introPlaying = false;
+  window.clearTimeout(introTimer);
+  ["keydown", "pointerdown", "wheel", "touchstart"].forEach(type => window.removeEventListener(type, endIntro));
+  document.documentElement.classList.remove("intro");
+  releaseMedia();
+  document.dispatchEvent(new Event("introend"));
+  if (currentShot === 0 && !shots[0].ended && !failedShots.has(0) && !failedShots.has(1)) prepareShot(1);
+}
+if (introPlaying) {
+  ["keydown", "pointerdown", "wheel", "touchstart"].forEach(type => window.addEventListener(type, endIntro, {passive:true}));
+  introTimer = window.setTimeout(endIntro, 20000);
+}
+
 function prepareShot(index) {
   const video = shots[index];
   if (video.dataset.src) {
@@ -81,6 +110,7 @@ function shotFailed(index) {
   failedShots.add(index);
   if (index !== currentShot || showingPhoto) return;
   if (index === 0) {
+    endIntro();
     autoReel = false;
     syncReel();
     updateReelControl();
@@ -103,6 +133,7 @@ function syncReel() {
     if (index !== currentShot || error.name === "AbortError") return;
     if (error.name === "NotAllowedError") {
       window.clearTimeout(loadTimer);
+      endIntro();
       autoReel = false;
       updateReelControl();
     } else {
@@ -122,7 +153,7 @@ shots.forEach((video, index) => {
     window.clearTimeout(loadTimer);
     showShot(index);
     const next = index + 1 < shots.length ? index + 1 : 1;
-    if (!failedShots.has(next)) prepareShot(next);
+    if (!introPlaying && !failedShots.has(next)) prepareShot(next);
   });
   video.addEventListener("waiting", () => {
     if (index !== currentShot || !mayPlayReel()) return;
@@ -133,6 +164,7 @@ shots.forEach((video, index) => {
     if (index === currentShot && mayPlayReel() && video.dataset.stop && video.currentTime >= Number(video.dataset.stop)) stepShot(1, true);
   });
   video.addEventListener("ended", () => {
+    if (index === 0) endIntro();
     if (index === currentShot) stepShot(1, true);
   });
   video.addEventListener("error", () => shotFailed(index));
@@ -168,7 +200,7 @@ if ("IntersectionObserver" in window) {
 document.addEventListener("visibilitychange", syncReel);
 window.addEventListener("online", () => { if (showingPhoto && !motion.matches) retryLandscapes(); });
 motion.addEventListener("change", () => {
-  if (motion.matches) autoReel = false;
+  if (motion.matches) { autoReel = false; endIntro(); }
   updateReelControl();
   syncReel();
 });
@@ -262,7 +294,8 @@ function setupScrollFilm(section) {
   if (video.dataset.copy) {
     const original = document.getElementById(video.dataset.copy);
     video.dataset.src = original.dataset.src || original.src;
-    video.poster = original.poster;
+    if (original.dataset.deferPoster) video.dataset.deferPoster = original.dataset.deferPoster;
+    else video.poster = original.poster;
   }
   const initialLabel = play.innerHTML;
   const max = Number(range.max);
@@ -280,7 +313,7 @@ function setupScrollFilm(section) {
   let queued = false;
 
   function load() {
-    if (page.hidden || !video.dataset.src) return;
+    if (introPlaying || page.hidden || !video.dataset.src) return;
     video.src = video.dataset.src;
     delete video.dataset.src;
     video.load();
@@ -427,6 +460,7 @@ function setupScrollFilm(section) {
     dialog.addEventListener("close", checkAutoplay);
   });
   motion.addEventListener("change", setMode);
+  document.addEventListener("introend", () => { if (visible && !page.hidden) { load(); schedule(); } });
   setMode();
   return {open() { visible = true; previousPosition = null; load(); updateRange(0); seek(); schedule(); }, pause};
 }
@@ -458,6 +492,7 @@ function routeGarden() {
   backTop.setAttribute("href", page ? "#" + page.id : "#top");
   syncReel();
   if (page) {
+    endIntro();
     home.querySelectorAll("[data-scroll-film]").forEach(section => films.get(section).pause());
     const heading = page.querySelector("h1");
     document.title = heading.textContent + " | Century Landscapes";
@@ -491,3 +526,4 @@ window.addEventListener("hashchange", routeGarden);
 routeGarden();
 updateReelControl();
 syncReel();
+if (!introPlaying) releaseMedia();
