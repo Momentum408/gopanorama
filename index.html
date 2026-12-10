@@ -8,6 +8,7 @@
   <title>Century Landscapes — Landscape Design &amp; Build</title>
   <link rel="icon" href="assets/icon.png">
   <link rel="preload" as="image" href="assets/film-poster.webp">
+  <script>if(!location.hash&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("intro")</script>
   <link rel="stylesheet" href="styles.css">
   <script src="navigation.js" defer></script>
   <script src="app.js" defer></script>
@@ -16,7 +17,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="mast" id="top">
     <div class="bounds header-inner">
-      <a class="brand" href="#top" aria-label="Century Landscapes home"><img src="assets/wordmark.webp" alt="Century Landscapes" width="648" height="220"></a>
+      <a class="brand" href="#top" aria-label="Century Landscapes home"><img data-defer-src="assets/wordmark.webp" alt="Century Landscapes" width="648" height="220"></a>
       <nav class="desktop-nav" aria-label="Main navigation"><a href="#gardens">Gardens</a><a href="#services">Services</a><a href="#approach">Our approach</a><a href="reviews.html">Reviews</a><a href="before-and-after.html">Work Catalogue</a></nav>
       <div class="head-actions"><button class="pill dark start-project">Start a project <span aria-hidden="true">↗</span></button><button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><i></i><i></i></button></div>
     </div>
@@ -24,7 +25,7 @@
   </header>
   <main id="main">
     <section class="hero" data-film="logo" aria-labelledby="hero-title">
-      <img class="hero-image active" src="assets/terrace.webp" alt="" width="1024" height="510">
+      <img class="hero-image active" data-defer-src="assets/terrace.webp" alt="" width="1024" height="510">
       <div class="logo-backdrop" aria-hidden="true"></div>
       <video class="reel-shot logo-shot active" data-title="Century Landscapes" src="assets/century-construction.mp4" data-rate="1" muted playsinline preload="auto" poster="assets/film-poster.webp" aria-hidden="true"></video>
       <video class="reel-shot" data-title="Laying fresh sod" data-src="https://videos.pexels.com/video-files/5492766/5492766-uhd_2560_1440_30fps.mp4" data-rate="0.65" data-start="0.3" data-stop="4.3" muted playsinline preload="none" aria-hidden="true"></video>
@@ -51,7 +52,7 @@
       <div class="yard-pin" data-pin>
         <header class="yard-heading"><h2 id="yard-title">Watch a garden <em>take shape.</em></h2></header>
         <div class="yard-stage">
-          <video id="yard-film" data-film-video data-src="assets/garden-design-to-build.mp4" muted playsinline preload="none" poster="assets/garden-design-sketch.webp" aria-label="An annotated garden sketch becomes a rendering, then a garden with a curved stone path, lawn and timber pergola." width="960" height="960"></video>
+          <video id="yard-film" data-film-video data-src="assets/garden-design-to-build.mp4" muted playsinline preload="none" data-defer-poster="assets/garden-design-sketch.webp" aria-label="An annotated garden sketch becomes a rendering, then a garden with a curved stone path, lawn and timber pergola." width="960" height="960"></video>
         </div>
         <div class="yard-controls">
           <a class="scroll-cue" href="#terrace-garden-tour-film" aria-label="Keep scrolling to the Terrace House"><span class="cue-arrow" aria-hidden="true">↓</span> Keep scrolling</a>
@@ -68,7 +69,7 @@
             <div><p class="card-type">Terraced garden</p><h3 id="terrace-garden-home-title">The Terrace House</h3></div>
             <a class="gallery-more" id="terrace-garden-card" href="#terrace-garden-build" aria-label="View more about The Terrace House">View more <span aria-hidden="true">↗</span></a>
           </header>
-          <div class="gallery-screen"><video id="terrace-garden-film" data-film-video data-src="assets/terrace-house-walk.mp4" poster="assets/terrace-house-opening.webp" width="1280" height="720" muted playsinline preload="none" aria-label="Pull back from a cedar living room over limestone terraces, olive trees and lavender."></video></div>
+          <div class="gallery-screen"><video id="terrace-garden-film" data-film-video data-src="assets/terrace-house-walk.mp4" data-defer-poster="assets/terrace-house-opening.webp" width="1280" height="720" muted playsinline preload="none" aria-label="Pull back from a cedar living room over limestone terraces, olive trees and lavender."></video></div>
           <div class="gallery-controls">
             <a class="scroll-cue" href="#dining-courtyard-tour-film" aria-label="Keep scrolling to the Dining Courtyard"><span class="cue-arrow" aria-hidden="true">↓</span> Keep scrolling</a>
             <label><span class="sr-only">The Terrace House film position</span><input data-film-range type="range" min="0" max="1000" value="0" aria-valuetext="Start of film"></label>
@@ -82,7 +83,7 @@
             <div><p class="card-type">Outdoor dining</p><h3 id="dining-courtyard-home-title">The Dining Courtyard</h3></div>
             <a class="gallery-more" id="dining-courtyard-card" href="#dining-courtyard-build" aria-label="View more about The Dining Courtyard">View more <span aria-hidden="true">↗</span></a>
           </header>
-          <div class="gallery-screen"><video id="dining-courtyard-film" data-film-video data-src="assets/dining-courtyard-walk.mp4" poster="assets/dining-doorway.webp" width="1112" height="834" muted playsinline preload="none" aria-label="Move from the dining room past the pergola and olive tree to the curved stone bench."></video></div>
+          <div class="gallery-screen"><video id="dining-courtyard-film" data-film-video data-src="assets/dining-courtyard-walk.mp4" data-defer-poster="assets/dining-doorway.webp" width="1112" height="834" muted playsinline preload="none" aria-label="Move from the dining room past the pergola and olive tree to the curved stone bench."></video></div>
           <div class="gallery-controls">
             <a class="scroll-cue" href="#forest-house-tour-film" aria-label="Keep scrolling to the Forest House"><span class="cue-arrow" aria-hidden="true">↓</span> Keep scrolling</a>
             <label><span class="sr-only">The Dining Courtyard film position</span><input data-film-range type="range" min="0" max="1000" value="0" aria-valuetext="Start of film"></label>
@@ -96,7 +97,7 @@
             <div><p class="card-type">Woodland &amp; water</p><h3 id="forest-house-home-title">The Forest House</h3></div>
             <a class="gallery-more" id="forest-house-card" href="#forest-house-build" aria-label="View more about The Forest House">View more <span aria-hidden="true">↗</span></a>
           </header>
-          <div class="gallery-screen"><video id="forest-house-film" data-film-video data-src="assets/forest-house-walk.mp4" poster="assets/forest-doorway.webp" width="1280" height="720" muted playsinline preload="none" aria-label="Rise from the cedar house over a woodland lawn and reflecting pond."></video></div>
+          <div class="gallery-screen"><video id="forest-house-film" data-film-video data-src="assets/forest-house-walk.mp4" data-defer-poster="assets/forest-doorway.webp" width="1280" height="720" muted playsinline preload="none" aria-label="Rise from the cedar house over a woodland lawn and reflecting pond."></video></div>
           <div class="gallery-controls">
             <a class="scroll-cue" href="#values-film" aria-label="Keep scrolling to our values"><span class="cue-arrow" aria-hidden="true">↓</span> Keep scrolling</a>
             <label><span class="sr-only">The Forest House film position</span><input data-film-range type="range" min="0" max="1000" value="0" aria-valuetext="Start of film"></label>
@@ -108,7 +109,7 @@
     <section class="gallery-film" id="values-film" data-scroll-film data-auto-film="gardens" aria-labelledby="values-title">
       <div class="gallery-pin" data-pin>
         <h2 class="sr-only" id="values-title">The values of Century Landscapes</h2>
-        <div class="gallery-screen"><video id="values-logo-film" data-film-video data-src="assets/values-and-logo.mp4" poster="assets/values-opening.webp" width="1280" height="720" muted playsinline preload="none" aria-label="Meticulous, dependable, knowledgeable and collaborative, followed by the complete Century Landscapes logo."></video></div>
+        <div class="gallery-screen"><video id="values-logo-film" data-film-video data-src="assets/values-and-logo.mp4" data-defer-poster="assets/values-opening.webp" width="1280" height="720" muted playsinline preload="none" aria-label="Meticulous, dependable, knowledgeable and collaborative, followed by the complete Century Landscapes logo."></video></div>
         <div class="gallery-controls">
           <a class="scroll-cue" href="#services"><span class="cue-arrow" aria-hidden="true">↓</span> Explore services</a>
           <label><span class="sr-only">Values and logo animation position</span><input data-film-range type="range" min="0" max="1000" value="0" aria-valuetext="Start of film"></label>
@@ -126,7 +127,7 @@
       </div>
     </div></section>
     <section class="approach bounds section-space" id="approach" aria-labelledby="approach-title">
-      <div class="approach-photo"><img src="assets/courtyard.webp" loading="lazy" alt="Slatted timber casts patterned shade across a garden courtyard"></div>
+      <div class="approach-photo"><img data-defer-src="assets/courtyard.webp" loading="lazy" alt="Slatted timber casts patterned shade across a garden courtyard"></div>
       <div class="approach-copy"><p class="eyebrow"><span class="rule"></span> Our approach</p><h2 id="approach-title">How a garden<br><em>takes shape.</em></h2>
       <ol class="process">
         <li><div><h3>Walk the site</h3><p>Start with the slope, the sun, the trees worth keeping and the way you use your yard.</p></div></li>
@@ -136,7 +137,7 @@
       </ol>
       <a class="scroll-cue section-cue" href="#your-landscape"><span class="cue-arrow" aria-hidden="true">↓</span> Your project</a></div>
     </section>
-    <section class="project-band" id="your-landscape"><img src="assets/meadow.webp" loading="lazy" alt=""><div class="bounds"><p class="eyebrow light"><span class="rule"></span> Your landscape</p><h2>What would you love<br>to do <em>outside?</em></h2><button class="pill ivory start-project">Start a project <span aria-hidden="true">↗</span></button><a class="scroll-cue project-cue" href="#questions"><span class="cue-arrow" aria-hidden="true">↓</span> Common questions</a></div></section>
+    <section class="project-band" id="your-landscape"><img data-defer-src="assets/meadow.webp" loading="lazy" alt=""><div class="bounds"><p class="eyebrow light"><span class="rule"></span> Your landscape</p><h2>What would you love<br>to do <em>outside?</em></h2><button class="pill ivory start-project">Start a project <span aria-hidden="true">↗</span></button><a class="scroll-cue project-cue" href="#questions"><span class="cue-arrow" aria-hidden="true">↓</span> Common questions</a></div></section>
     <section class="faq bounds section-space" id="questions"><h2>Common questions</h2><div>
       <details><summary>What should I bring to a first conversation?<span class="plus" aria-hidden="true"></span></summary><p>A few photos, rough measurements and a short wish list are a good start. Include anything you want to keep, such as a mature tree or a favorite view.</p></details>
       <details><summary>Can the garden be built in stages?<span class="plus" aria-hidden="true"></span></summary><p>A whole-site plan can account for future phases. Think about access, drainage and irrigation early so the first phase leaves room for the next.</p></details>
@@ -168,12 +169,12 @@
       <section class="design-keyframes" aria-labelledby="terrace-garden-keyframes">
         <h3 id="terrace-garden-keyframes">Terrace House keyframes</h3>
         <div class="keyframe-grid">
-          <figure><img src="assets/terrace-frame-01-00s-fireplace.webp" width="672" height="378" loading="lazy" decoding="async" alt="A lit fireplace and pale hearth between a timber post and a table."><figcaption><strong>The hearth</strong> <small class="frame-time">0:00</small><p>The long stone hearth establishes the sightline back into the house from the upper landing.</p></figcaption></figure>
-          <figure><img src="assets/terrace-frame-02-03s-living-room.webp" width="672" height="378" loading="lazy" decoding="async" alt="A cream sofa and timber dining table sit under an exposed cedar ceiling."><figcaption><strong>The living room</strong> <small class="frame-time">0:03</small><p>The oak floor and exposed beams run toward the garden doors, with dining and seating on either side.</p></figcaption></figure>
-          <figure><img src="assets/terrace-frame-03-05s-threshold.webp" width="672" height="378" loading="lazy" decoding="async" alt="Open dark-framed doors viewed from the stone landing."><figcaption><strong>The upper landing</strong> <small class="frame-time">0:05</small><p>Pale limestone begins at the open doors, marking the change from the timber floor to the garden.</p></figcaption></figure>
-          <figure><img src="assets/terrace-frame-04-08s-limestone-steps.webp" width="672" height="378" loading="lazy" decoding="async" alt="Purple flowers and silver foliage flank a flight of pale steps."><figcaption><strong>The first flight</strong> <small class="frame-time">0:08</small><p>Broad limestone treads descend between low stone walls planted with lavender and sage.</p></figcaption></figure>
-          <figure><img src="assets/terrace-frame-05-11s-lower-landing.webp" width="672" height="378" loading="lazy" decoding="async" alt="A bending stair climbs toward the cedar house between mature trees."><figcaption><strong>The lower bend</strong> <small class="frame-time">0:11</small><p>The change in stair direction leaves a deep planting pocket at the inside of the turn.</p></figcaption></figure>
-          <figure><img src="assets/terrace-frame-06-15s-raised-garden-view.webp" width="672" height="378" loading="lazy" decoding="async" alt="The roof and two curved garden levels seen between the oak and olive."><figcaption><strong>The planted terraces</strong> <small class="frame-time">0:15</small><p>From above, the curved retaining walls show how the planting beds step down the slope.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/terrace-frame-01-00s-fireplace.webp" width="672" height="378" loading="lazy" decoding="async" alt="A lit fireplace and pale hearth between a timber post and a table."><figcaption><strong>The hearth</strong> <small class="frame-time">0:00</small><p>The long stone hearth establishes the sightline back into the house from the upper landing.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/terrace-frame-02-03s-living-room.webp" width="672" height="378" loading="lazy" decoding="async" alt="A cream sofa and timber dining table sit under an exposed cedar ceiling."><figcaption><strong>The living room</strong> <small class="frame-time">0:03</small><p>The oak floor and exposed beams run toward the garden doors, with dining and seating on either side.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/terrace-frame-03-05s-threshold.webp" width="672" height="378" loading="lazy" decoding="async" alt="Open dark-framed doors viewed from the stone landing."><figcaption><strong>The upper landing</strong> <small class="frame-time">0:05</small><p>Pale limestone begins at the open doors, marking the change from the timber floor to the garden.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/terrace-frame-04-08s-limestone-steps.webp" width="672" height="378" loading="lazy" decoding="async" alt="Purple flowers and silver foliage flank a flight of pale steps."><figcaption><strong>The first flight</strong> <small class="frame-time">0:08</small><p>Broad limestone treads descend between low stone walls planted with lavender and sage.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/terrace-frame-05-11s-lower-landing.webp" width="672" height="378" loading="lazy" decoding="async" alt="A bending stair climbs toward the cedar house between mature trees."><figcaption><strong>The lower bend</strong> <small class="frame-time">0:11</small><p>The change in stair direction leaves a deep planting pocket at the inside of the turn.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/terrace-frame-06-15s-raised-garden-view.webp" width="672" height="378" loading="lazy" decoding="async" alt="The roof and two curved garden levels seen between the oak and olive."><figcaption><strong>The planted terraces</strong> <small class="frame-time">0:15</small><p>From above, the curved retaining walls show how the planting beds step down the slope.</p></figcaption></figure>
         </div>
       </section>
       <div class="tour-columns">
@@ -229,12 +230,12 @@
       <section class="design-keyframes" aria-labelledby="dining-courtyard-keyframes">
         <h3 id="dining-courtyard-keyframes">Dining Courtyard keyframes</h3>
         <div class="keyframe-grid">
-          <figure><img src="assets/dining-courtyard-keyframe-1.webp" width="672" height="378" loading="lazy" decoding="async" alt="A shaded living room opens onto a sunlit courtyard with an olive tree."><figcaption><strong>The view from indoors</strong><p>The open doorway frames the olive tree and gives the walk into the courtyard a clear destination.</p></figcaption></figure>
-          <figure><img src="assets/dining-courtyard-keyframe-2.webp" width="672" height="378" loading="lazy" decoding="async" alt="The doorway opens onto stone paving beside the timber dining table."><figcaption><strong>Across the threshold</strong><p>Pale paving connects the doorway to the outdoor table, with room to pass beside the chairs.</p></figcaption></figure>
-          <figure><img src="assets/dining-courtyard-keyframe-3.webp" width="672" height="378" loading="lazy" decoding="async" alt="Slatted pergola beams shade the table at the left of the courtyard."><figcaption><strong>Under the pergola</strong><p>Timber slats cast bands of shade over the table and mark the edge of the dining space.</p></figcaption></figure>
-          <figure><img src="assets/dining-courtyard-keyframe-4.webp" width="672" height="378" loading="lazy" decoding="async" alt="A curved path passes an olive trunk, ornamental grasses and purple flowers."><figcaption><strong>Around the olive</strong><p>The path bends around the trunk. Low planting along the inside of the curve leaves the stone bench in view.</p></figcaption></figure>
-          <figure><img src="assets/dining-courtyard-keyframe-5.webp" width="672" height="378" loading="lazy" decoding="async" alt="A pale cushioned seat curves along the paving with the pergola beyond."><figcaption><strong>The seating circle</strong><p>The curved stone seat turns conversation inward and gives a view back toward the dining terrace.</p></figcaption></figure>
-          <figure><img src="assets/dining-courtyard-keyframe-6.webp" width="672" height="378" loading="lazy" decoding="async" alt="The dining terrace and rounded seating court seen from above."><figcaption><strong>The courtyard plan</strong><p>The elevated view shows how the path links two gathering places around the same tree.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/dining-courtyard-keyframe-1.webp" width="672" height="378" loading="lazy" decoding="async" alt="A shaded living room opens onto a sunlit courtyard with an olive tree."><figcaption><strong>The view from indoors</strong><p>The open doorway frames the olive tree and gives the walk into the courtyard a clear destination.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/dining-courtyard-keyframe-2.webp" width="672" height="378" loading="lazy" decoding="async" alt="The doorway opens onto stone paving beside the timber dining table."><figcaption><strong>Across the threshold</strong><p>Pale paving connects the doorway to the outdoor table, with room to pass beside the chairs.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/dining-courtyard-keyframe-3.webp" width="672" height="378" loading="lazy" decoding="async" alt="Slatted pergola beams shade the table at the left of the courtyard."><figcaption><strong>Under the pergola</strong><p>Timber slats cast bands of shade over the table and mark the edge of the dining space.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/dining-courtyard-keyframe-4.webp" width="672" height="378" loading="lazy" decoding="async" alt="A curved path passes an olive trunk, ornamental grasses and purple flowers."><figcaption><strong>Around the olive</strong><p>The path bends around the trunk. Low planting along the inside of the curve leaves the stone bench in view.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/dining-courtyard-keyframe-5.webp" width="672" height="378" loading="lazy" decoding="async" alt="A pale cushioned seat curves along the paving with the pergola beyond."><figcaption><strong>The seating circle</strong><p>The curved stone seat turns conversation inward and gives a view back toward the dining terrace.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/dining-courtyard-keyframe-6.webp" width="672" height="378" loading="lazy" decoding="async" alt="The dining terrace and rounded seating court seen from above."><figcaption><strong>The courtyard plan</strong><p>The elevated view shows how the path links two gathering places around the same tree.</p></figcaption></figure>
         </div>
       </section>
       <div class="tour-columns">
@@ -277,12 +278,12 @@
       <section class="design-keyframes" aria-labelledby="forest-house-keyframes">
         <h3 id="forest-house-keyframes">Forest House keyframes</h3>
         <div class="keyframe-grid">
-          <figure><img src="assets/forest-house-keyframe-1.webp" width="672" height="378" loading="lazy" decoding="async" alt="A dark timber post frames the dining table and a pale fireplace."><figcaption><strong>The hearth</strong><p>The pale fireplace gives the eye a fixed point as the view moves back through the darker cedar interior.</p></figcaption></figure>
-          <figure><img src="assets/forest-house-keyframe-2.webp" width="672" height="378" loading="lazy" decoding="async" alt="Wide cedar ceiling beams span the living room and dining area."><figcaption><strong>The open living room</strong><p>The open span between timber posts gives the seating area an uninterrupted view out to the garden.</p></figcaption></figure>
-          <figure><img src="assets/forest-house-keyframe-3.webp" width="672" height="378" loading="lazy" decoding="async" alt="Gray terrace steps below the open cedar façade, with white flowers on the left."><figcaption><strong>The stone threshold</strong><p>Broad gray steps carry the line of the open doorway down to the lawn.</p></figcaption></figure>
-          <figure><img src="assets/forest-house-keyframe-4.webp" width="672" height="378" loading="lazy" decoding="async" alt="A bridge spans dark water between the mown lawn and red maple."><figcaption><strong>The pond crossing</strong><p>A low timber bridge crosses the narrow reflecting pond beside the red maple.</p></figcaption></figure>
-          <figure><img src="assets/forest-house-keyframe-5.webp" width="672" height="378" loading="lazy" decoding="async" alt="Ferns and clipped pines border a rectangular lawn and a long pond."><figcaption><strong>The woodland border</strong><p>Ferns and low pines soften the lawn edge, while the straight pond coping holds a clear line toward the house.</p></figcaption></figure>
-          <figure><img src="assets/forest-house-keyframe-6.webp" width="672" height="378" loading="lazy" decoding="async" alt="An elevated view of the cedar house, central lawn, reflecting pond and surrounding trees."><figcaption><strong>The garden from above</strong><p>The lawn and pond run side by side. Taller trees enclose them while leaving the view to the house open.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/forest-house-keyframe-1.webp" width="672" height="378" loading="lazy" decoding="async" alt="A dark timber post frames the dining table and a pale fireplace."><figcaption><strong>The hearth</strong><p>The pale fireplace gives the eye a fixed point as the view moves back through the darker cedar interior.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/forest-house-keyframe-2.webp" width="672" height="378" loading="lazy" decoding="async" alt="Wide cedar ceiling beams span the living room and dining area."><figcaption><strong>The open living room</strong><p>The open span between timber posts gives the seating area an uninterrupted view out to the garden.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/forest-house-keyframe-3.webp" width="672" height="378" loading="lazy" decoding="async" alt="Gray terrace steps below the open cedar façade, with white flowers on the left."><figcaption><strong>The stone threshold</strong><p>Broad gray steps carry the line of the open doorway down to the lawn.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/forest-house-keyframe-4.webp" width="672" height="378" loading="lazy" decoding="async" alt="A bridge spans dark water between the mown lawn and red maple."><figcaption><strong>The pond crossing</strong><p>A low timber bridge crosses the narrow reflecting pond beside the red maple.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/forest-house-keyframe-5.webp" width="672" height="378" loading="lazy" decoding="async" alt="Ferns and clipped pines border a rectangular lawn and a long pond."><figcaption><strong>The woodland border</strong><p>Ferns and low pines soften the lawn edge, while the straight pond coping holds a clear line toward the house.</p></figcaption></figure>
+          <figure><img data-defer-src="assets/forest-house-keyframe-6.webp" width="672" height="378" loading="lazy" decoding="async" alt="An elevated view of the cedar house, central lawn, reflecting pond and surrounding trees."><figcaption><strong>The garden from above</strong><p>The lawn and pond run side by side. Taller trees enclose them while leaving the view to the house open.</p></figcaption></figure>
         </div>
       </section>
       <div class="tour-columns">
@@ -300,7 +301,7 @@
       <button class="pill dark tour-brief" type="button" data-direction="The Forest House">Use this in my brief <span aria-hidden="true">↗</span></button>
     </article>
   </main>
-  <footer><div class="bounds footer-wrap"><a href="#top" aria-label="Century Landscapes home"><img src="assets/wordmark.webp" width="192" height="65" alt="Century Landscapes"></a><p>© 2026 Century Landscapes</p><a class="footer-email" href="mailto:artur@momentum-tennis.com">artur@momentum-tennis.com</a><a class="backtop" href="#top">Back to top <span aria-hidden="true">↑</span></a></div></footer>
+  <footer><div class="bounds footer-wrap"><a href="#top" aria-label="Century Landscapes home"><img data-defer-src="assets/wordmark.webp" width="192" height="65" alt="Century Landscapes"></a><p>© 2026 Century Landscapes</p><a class="footer-email" href="mailto:artur@momentum-tennis.com">artur@momentum-tennis.com</a><a class="backtop" href="#top">Back to top <span aria-hidden="true">↑</span></a></div></footer>
   <dialog id="project-dialog" aria-labelledby="project-title"><button class="close" aria-label="Close project brief">×</button><div class="dialog-copy"><p class="eyebrow"><span class="rule"></span> Project planner</p><h2 id="project-title">Your outdoor space.</h2><p id="form-description">Tell us about your space. Your email app will open with a project inquiry addressed to <a href="mailto:artur@momentum-tennis.com">artur@momentum-tennis.com</a>.</p>
     <form id="project-form"><div class="form-pair"><label>Your name<input name="name" autocomplete="name" required maxlength="100"></label><label>Project city<input name="city" autocomplete="address-level2" required maxlength="100"></label></div>
     <label>Design direction<select name="direction"><option>Open to ideas</option><option>The Terrace House</option><option>The Dining Courtyard</option><option>The Forest House</option></select></label>
