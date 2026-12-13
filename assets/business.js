@@ -18,7 +18,7 @@ window.GP_BUSINESS = {
   languages: "Se habla español",
   city: "San Jose",
   region: "CA",
-  serviceArea: "San Jose and the South Bay", // shown in the footer and trust bar
+  serviceArea: "the South Bay and greater Bay Area", // shown in the footer and trust bar
   yelp: "https://www.yelp.com/biz/go-panorama-landscaping-san-jose-2",
   instagram: "",
   google: ""            // Google Business Profile link
