@@ -2,179 +2,1216 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f6f3eb">
-  <meta name="description" content="Explore gardens, stonework and outdoor living with Century Landscapes. Find a design direction and shape a brief for your own landscape.">
-  <title>Century Landscapes — Landscape Design &amp; Build</title>
-  <link rel="icon" href="assets/icon.png">
-  <link rel="preload" as="image" href="assets/film-poster.webp">
-  <script>if(!location.hash&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("intro")</script>
-  <link rel="stylesheet" href="styles.css">
-  <script src="navigation.js" defer></script>
-  <script src="app.js" defer></script>
+  <meta name="description" content="Explore gardens, stonework and outdoor living with GO Panorama Landscaping. Find a design direction and shape a brief for your own landscape.">
+  <title>GO Panorama Landscaping — Landscape Design &amp; Build</title>
+  <link rel="icon" href="assets/028ee7aa0bcc.png?v=go-panorama-landscaping">
+  <link rel="preload" as="image" href="assets/go-panorama-logo-original-start.jpg">
+  <link rel="preload" as="font" href="assets/cormorant-garamond-medium-lining-latin.woff" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="assets/approach.css">
+  <link rel="stylesheet" href="assets/project-book.css">
+  <link rel="stylesheet" href="assets/section-emblems.css">
+  <script src="assets/section-emblems.js" defer></script>
+  <script src="assets/approach.js" defer></script>
+  <style>:root{--paper:#f6f3eb;--paper-deep:#ece9df;--ink:#172f24;--green:#153c2a;--olive:#a8b386;--muted:#545d51;--line:#cbcdbf;--serif:"Baskervville","Baskerville","Iowan Old Style","Palatino Linotype",Georgia,serif;--sans:"DM Sans","Avenir Next",Avenir,Arial,sans-serif;--edge:clamp(22px,5.4vw,104px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;color:var(--ink);background:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+@supports(overflow:clip){html,body{overflow-x:clip}}
+body:has(dialog[open]){overflow:hidden}
+button,input,textarea,select{font:inherit}
+button,a,summary{-webkit-tap-highlight-color:transparent}
+button{color:inherit;cursor:pointer}
+button{border:0}
+a{color:inherit;text-decoration:none}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #b8823d;outline-offset:5px}
+img,video{display:block;max-width:100%}
+h1,h2,h3,p,dl,dd,ol{margin:0}
+h1,h2,h3,.garden-card strong,.service-list summary{font-family:var(--serif);font-weight:400}
+h2{font-size:clamp(48px,5.9vw,94px);line-height:1.03;letter-spacing:-.052em}
+em{font-weight:400}
+.bounds{width:100%;max-width:1920px;margin-inline:auto;padding-inline:var(--edge)}
+.section-space{padding-block:clamp(65px,7.2vw,120px)}
+.eyebrow,.card-type,.count{font-size:10px;font-weight:650;letter-spacing:.16em;text-transform:uppercase}
+.eyebrow{display:flex;align-items:center;gap:13px;font-size:11px;color:#506044;line-height:1.4}
+.rule{display:inline-block;width:34px;height:1px;background:#82916a;flex:none}
+.light{color:#f6f3e9}.light .rule{background:#c3cba5}
+.pill{border-radius:50px;display:inline-flex;align-items:center;justify-content:center;gap:21px;font-family:var(--sans);font-size:13px;font-weight:650;letter-spacing:.005em;min-height:46px;padding:0 22px;transition:background .2s,transform .2s}
+.pill:hover{transform:translateY(-2px)}
+.pill span{font-family:Arial,sans-serif;font-size:19px;font-weight:400;line-height:1}
+.dark{color:#fff;background:var(--green)}.dark:hover{background:#28513a}
+.ivory{background:var(--paper);color:var(--ink)}.ivory:hover{background:#fff}
+.skip{position:fixed;top:-100px;left:10px;background:white;padding:10px;z-index:15}.skip:focus{top:5px}
+.mast{background:var(--paper);position:relative;z-index:3}
+.header-inner{height:88px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:28px}
+.brand{width:197px;aspect-ratio:648/220;display:block;position:relative;margin-left:-5px;overflow:hidden}
+.brand img{width:100%;height:100%;object-fit:contain}
+
+.desktop-nav{display:flex;align-items:center;gap:clamp(16px,2.2vw,36px);font-size:14px;font-weight:550}
+.desktop-nav a{padding-block:8px;background-image:linear-gradient(currentColor,currentColor);background-size:0 1px;background-position:0 88%;background-repeat:no-repeat;transition:background-size .2s}
+.desktop-nav a:hover{background-size:100% 1px}
+.head-actions{justify-self:end;display:flex;align-items:center;gap:10px}.menu-toggle,.mobile-nav{display:none}
+.hero{isolation:isolate;position:relative;background:#344530;color:#fff;overflow:hidden}
+.hero-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 53%;z-index:-3;opacity:0;transition:opacity .65s ease}
+.hero[data-reel-fallback] .hero-image{opacity:1}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,22,12,.65),rgba(14,25,15,.24) 44%,rgba(11,23,15,.025) 78%),linear-gradient(0deg,rgba(9,22,14,.58),transparent 25%)}
+.hero-inner{min-height:540px;height:clamp(550px,70svh,790px);display:flex;flex-direction:column;justify-content:center;position:relative;padding-top:30px;padding-bottom:89px}
+.hero-copy{max-width:720px}
+.hero h1{font-size:clamp(86px,8.65vw,156px);letter-spacing:-.058em;line-height:.88;margin:28px 0 21px;text-shadow:0 2px 22px rgba(6,24,13,.12)}
+.hero h1 em{letter-spacing:-.048em}
+.hero-intro{font-size:clamp(16px,1.2vw,20px);line-height:1.48;max-width:390px;color:#fff}
+.hero-actions{display:flex;gap:28px;align-items:center;margin-top:27px}
+.film-link{display:inline-flex;align-items:center;gap:9px;background:transparent;color:inherit;font-weight:600;font-size:13px;padding:8px 0}
+.play-icon{display:grid;place-items:center;width:28px;height:28px;border:1px solid #fcfff7a6;border-radius:50%;font-size:10px;text-indent:2px}
+.film-link:hover .play-icon,.round:hover{background:#ffffff32}
+.hero-foot{display:flex;justify-content:space-between;align-items:center;position:absolute;bottom:24px;right:var(--edge);left:var(--edge)}
+.scroll-cue {
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  min-height:40px;
+  font:500 12px/1.3 var(--sans);
+  color:var(--muted);
+  white-space:nowrap;
+}
+.scroll-cue:hover,.scroll-cue:focus-visible {text-decoration:underline;text-underline-offset:4px}
+.cue-arrow {display:inline-block;font:400 16px/1 var(--sans)}
+.hero-foot .scroll-cue,.services .scroll-cue,.project-band .scroll-cue {color:#f4f1e4}
+.section-cue {margin-top:12px}
+.project-cue {margin-inline-start:18px}
+@media(prefers-reduced-motion:no-preference) {
+  .hero-foot .cue-arrow {animation:scroll-hint 1.5s ease-in-out 1s 2}
+  @keyframes scroll-hint {0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+}
+.slide-nav{display:flex;align-items:center;gap:7px}
+.slide-info{display:flex;align-items:center;gap:16px;margin-right:11px}
+#slide-caption{font:italic 19px var(--serif)}
+.count{white-space:nowrap;letter-spacing:.09em;font-size:10px;color:#e3e6da}.count b{color:white}
+.round{display:grid;place-items:center;width:39px;height:39px;border:1px solid #fff9;border-radius:50%;color:white;background:#20352240;font:20px Arial;transition:background .2s}
+.section-intro{display:flex;justify-content:space-between;align-items:flex-end;gap:35px;margin-bottom:34px}
+.section-intro .eyebrow,.approach-copy .eyebrow,.services-heading .eyebrow{margin-bottom:17px}
+.section-intro>p{max-width:340px;color:var(--muted);line-height:1.65;font-size:15px;margin-bottom:5px}
+.garden-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.05vw,38px)}
+.garden-card{background:transparent;padding:0;text-align:left}
+.card-photo{position:relative;aspect-ratio:1.46;display:block;overflow:hidden;background:#cbd0b7}
+.card-photo img,.approach-photo img{width:100%;height:100%;object-fit:cover;transition:transform .65s ease}
+.garden-card:hover img{transform:scale(1.04)}
+.image-arrow{position:absolute;bottom:14px;right:14px;width:35px;height:35px;border-radius:50%;display:grid;place-items:center;background:var(--paper);color:var(--ink);font:20px Arial}
+.card-type{display:block;color:#59664b;margin:17px 0 4px;font-size:9px}
+.garden-card strong{display:block;font-size:clamp(26px,2.5vw,42px);letter-spacing:-.035em;line-height:1.1}
+.services{
+  background-color:#183b2c;
+  background-image:linear-gradient(90deg,rgba(9,30,20,.76),rgba(9,30,20,.48) 38%,rgba(9,30,20,.82) 61%,rgba(9,30,20,.86)),url("assets/catalogue/backyard-oasis/outdoor-flooring.jpg");
+  background-position:center,center 52%;
+  background-size:cover;
+  background-repeat:no-repeat;
+  color:var(--paper)
+}
+.service-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:10%;align-items:center;padding-block:clamp(65px,7vw,120px)}
+.services-heading h2{font-size:clamp(38px,4.8vw,76px)}
+.services-heading>p:last-child{margin-top:24px;max-width:330px;color:#d0d9c9;font-size:15px}
+details{border-top:1px solid var(--line)}
+summary{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+.plus{position:relative;width:14px;height:14px;flex:0 0 14px}
+.plus::before,.plus::after{content:"";position:absolute;left:0;top:6px;width:14px;height:1px;background:currentColor}
+.plus::after{transform:rotate(90deg);transition:transform .18s}
+details[open]>summary .plus::after{transform:rotate(0deg)}
+.service-list details{border-color:#80917c}.service-list details:last-of-type{border-bottom:1px solid #80917c}
+.service-list summary{font-size:clamp(27px,2.8vw,47px);letter-spacing:-.035em;padding-block:19px}
+.service-detail{color:#dce3d6;padding:0 24px 26px 0;font-size:16px;line-height:1.65}
+.service-detail p{margin:0 0 18px}
+.service-detail ul{padding-left:20px;display:grid;gap:12px}
+.service-detail strong{color:var(--paper);font-weight:600}
+.approach{display:grid;grid-template-columns:1fr .92fr;align-items:stretch;gap:clamp(35px,7.5vw,140px)}
+.approach-photo{overflow:hidden;min-height:100%;background:#c3c9b5}.approach-photo img{object-position:56% center}
+.approach-copy h2{font-size:clamp(46px,5vw,84px)}
+.process{list-style:none;counter-reset:step;padding:0;margin-top:30px}
+.process li{counter-increment:step;display:flex;gap:20px;padding:15px 0;border-top:1px solid var(--line)}
+.process li::before{content:counter(step,decimal-leading-zero);padding-top:4px;font:500 11px var(--sans);color:#687559;letter-spacing:.08em}
+.process li:last-child{padding-bottom:0}
+.process h3{font-size:25px;letter-spacing:-.025em;line-height:1.2}
+.process p{font-size:14px;color:var(--muted);line-height:1.55;margin-top:5px}
+.project-band{isolation:isolate;position:relative;overflow:hidden;background:var(--green);color:white}
+.project-band>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;z-index:-3}
+.project-band::after{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#102417d6,#10241761)}
+.project-band .bounds{padding-block:clamp(64px,7vw,118px)}
+.project-band h2{margin-block:19px 27px;font-size:clamp(50px,6vw,96px)}
+.faq{display:grid;grid-template-columns:.84fr 1.16fr;gap:45px}
+.faq h2{font-size:clamp(38px,4.2vw,69px)}
+.faq summary{font-weight:600;padding-block:18px;font-size:16px}
+.faq details:last-child{border-bottom:1px solid var(--line)}.faq details>p{color:var(--muted);font-size:15px;max-width:620px;padding:0 20px 20px 0}
+footer{background:var(--paper-deep)}.footer-wrap{display:flex;justify-content:space-between;align-items:center;gap:30px;padding-block:24px}.footer-wrap img{mix-blend-mode:multiply}
+footer p{font-size:12px}
+.footer-actions{display:grid;justify-items:center;gap:14px;padding-block:0 24px;font-size:14px}
+.footer-actions .backtop{gap:9px}
+dialog{position:fixed;padding:0;border:0;border-radius:4px;background:var(--paper);color:var(--ink);max-width:min(650px,calc(100% - 32px));width:100%;max-height:88svh;overflow:auto;box-shadow:0 30px 100px #071b1461}
+dialog::backdrop{background:rgba(12,30,21,.76);backdrop-filter:blur(4px)}
+.dialog-copy{padding:34px clamp(23px,4vw,47px) 38px}.dialog-copy h2{font-size:clamp(39px,5vw,62px);margin:12px 0 15px}
+.dialog-copy>p:not(.eyebrow){color:var(--muted);line-height:1.6}
+.close{z-index:1;position:absolute;top:12px;right:12px;height:40px;width:40px;background:var(--paper);color:var(--ink);border:1px solid #56655055;border-radius:50%;font:26px/1 Arial}
+.study-image{width:100%;height:clamp(150px,28vh,290px);object-fit:cover}
+.materials{display:grid;grid-template-columns:auto 1fr;gap:7px 18px;border-block:1px solid var(--line);padding:16px 0;margin:20px 0 24px;font-size:13px}
+.materials dt{font-weight:650}.materials dd{color:var(--muted)}
+#project-dialog .eyebrow{padding-right:30px}
+form{display:grid;gap:16px;margin-top:24px}
+.form-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:5px;font-size:13px;font-weight:600}
+input,select,textarea{width:100%;min-width:0;border:1px solid #9ca58f;border-radius:3px;background:#fffefa;color:var(--ink);padding:9px 11px;font-size:16px;line-height:1.4}
+textarea{resize:vertical}form .pill{justify-self:start}.form-status{font-size:13px;color:var(--green)}.form-status:empty{display:none}
+@media(min-width:1600px){.header-inner{height:98px}}
+@media(min-width:821px) and (max-width:1000px){.header-inner .brand{width:164px}.desktop-nav{gap:18px;font-size:13px}.header-inner{gap:20px}}
+@media(max-width:820px){
+ .header-inner{height:74px;grid-template-columns:1fr auto;gap:12px}.brand{width:164px}.desktop-nav{display:none}.head-actions .pill{min-height:40px;padding:0 16px;font-size:12px;gap:13px}
+ .menu-toggle{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;background:transparent;width:42px;height:42px}.menu-toggle i{width:21px;height:1.5px;background:var(--green)}
+ .menu-toggle[aria-expanded=true] i:first-child{transform:translateY(3.25px) rotate(45deg)}.menu-toggle[aria-expanded=true] i:last-child{transform:translateY(-3.25px) rotate(-45deg)}
+ .mobile-nav:not([hidden]){display:grid;position:absolute;top:100%;left:0;right:0;padding:10px var(--edge) 20px;background:var(--paper);box-shadow:0 12px 20px #15251818}.mobile-nav a{padding:12px 0;border-top:1px solid var(--line)}
+ .hero-inner{height:clamp(525px,70svh,690px)}.hero-image{object-position:60% center}
+ .section-intro>p{max-width:260px;font-size:14px}.garden-grid{gap:15px}.card-photo{aspect-ratio:1.2}.garden-card strong{font-size:26px}
+ .service-grid{gap:6%}.approach{gap:33px;grid-template-columns:.85fr 1fr}.faq{gap:28px}
+}
+@media(max-width:620px){
+ .header-inner{height:69px;gap:6px}.brand{width:140px}.head-actions{gap:0}.head-actions .pill{min-height:36px;padding:0 13px;font-size:11px;gap:7px}.head-actions .pill span{font-size:15px}.menu-toggle{width:34px}
+ .hero-inner{height:clamp(540px,72svh,680px);min-height:0;padding-top:10px;padding-bottom:62px}
+ .hero::before{background:linear-gradient(90deg,rgba(10,24,11,.62),rgba(10,24,11,.19)),linear-gradient(0deg,#0a1c13a1,transparent 25%)}
+ .hero h1{font-size:clamp(74px,16vw,95px);margin:24px 0 23px}.hero-intro{font-size:16px;max-width:318px}.hero-actions{gap:20px;flex-wrap:wrap;row-gap:10px}.hero-actions .pill{min-height:44px;padding:0 17px;font-size:12px;gap:15px}.film-link{font-size:12px}
+ .hero-foot{align-items:center;bottom:19px;gap:10px}
+ .hero-foot .scroll-cue{flex:none;font-size:11px;gap:5px}
+ .slide-nav,.slide-info{min-width:0}
+ .slide-nav .round,.slide-nav .count{flex:none}
+ .slide-info #slide-caption{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .slide-info{gap:10px;margin-right:4px}#slide-caption{font-size:16px}.round{width:34px;height:34px;font-size:17px}.count{font-size:9px}
+ .section-intro{display:block;margin-bottom:27px}.section-intro>p{max-width:355px;margin-top:15px}.section-intro .eyebrow{margin-bottom:12px}h2{font-size:49px}
+ .garden-grid{grid-template-columns:1fr;gap:30px}.card-photo{aspect-ratio:1.75}.card-type{margin-top:13px}.garden-card strong{font-size:31px}
+ .services{
+   background-image:linear-gradient(180deg,rgba(9,30,20,.68),rgba(9,30,20,.80) 88vw,#183b2c 158vw),url("assets/catalogue/backyard-oasis/outdoor-flooring.jpg");
+   background-size:cover,auto 160vw;
+   background-position:center,center top
+ }
+ .service-grid,.approach,.faq{grid-template-columns:1fr;gap:32px}.services-heading>p:last-child{margin-top:16px}.service-list summary{font-size:28px;padding-block:16px}
+ .approach-photo{height:285px;min-height:0}.approach-copy h2 br{display:none}.process{margin-top:23px}
+ .faq h2{font-size:42px}.faq summary{font-size:15px}.footer-wrap{display:grid;grid-template-columns:1fr auto;gap:6px 15px;padding-block:23px}.footer-wrap>a:first-child{grid-column:1/-1}.footer-wrap img{width:146px;height:auto;margin-left:-4px}.footer-wrap p{font-size:11px}
+ .form-pair{grid-template-columns:1fr}.dialog-copy{padding-top:30px}
+}
+@media(max-width:370px){:root{--edge:16px}.brand{width:123px}.hero-actions{gap:15px}.slide-info{gap:6px}.hero h1{font-size:72px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:0s!important;animation-duration:0s!important}}
+
+.inquiry-actions{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.save-brief{background:transparent;text-decoration:underline;text-underline-offset:4px;padding:9px 2px;font-size:13px}
+#form-description a,.footer-contact{text-decoration:underline;text-underline-offset:3px}
+.footer-contact{font-size:13px}
+@media(max-width:620px){.footer-contact{grid-column:1;grid-row:2}.footer-wrap p{grid-column:1;grid-row:3}}
+
+
+
+.hero-inner{height:calc(100svh - 88px);min-height:520px;padding-block:60px 90px}
+.hero-foot{bottom:clamp(20px,4vh,54px)}
+.hero::before{transition:opacity .65s ease}
+.logo-backdrop{position:absolute;inset:0;z-index:-2;background:#e2dbd0;opacity:0;transition:opacity .65s ease;pointer-events:none}
+.hero[data-film="logo"]{color:var(--ink)}
+.hero[data-film="logo"] .logo-backdrop{opacity:1}
+.hero[data-film="logo"]::before{opacity:0}
+.hero[data-film="logo"] :is(.hero-intro,.light,.scroll-cue,.count,.count b){color:var(--ink)}
+.hero[data-film="logo"] .light .rule{background:#61775d}
+.hero[data-film="logo"] .ivory{background:var(--green);color:white}
+.hero[data-film="logo"] .play-icon{border-color:#30493980}
+.hero[data-film="logo"] .round{color:var(--ink);border-color:#30493980;background:#faf7ef77}
+.hero[data-film="logo"] .round:hover{background:#faf7ef}
+@media(min-width:761px){
+  .hero[data-film="logo"] .hero-copy{max-width:43%}
+}
+@media(min-width:761px) and (max-width:820px){
+  .hero-inner{height:calc(100svh - 74px)}
+}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#slide-motion{font-size:14px}
+.reel-shot{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity .75s ease;pointer-events:none}
+.reel-shot.active{opacity:1}
+.hero[data-cut-from-logo] .reel-shot.active{transition:none}
+
+.hero .logo-shot{inset:0 0 0 auto;width:62%;object-fit:contain;mask-image:linear-gradient(to right,transparent,#000 13%);background:#e2dbd0}
+@media(max-width:760px){
+  .hero-inner{height:calc(100svh - 69px);min-height:max(550px,calc(340px + 30vw));justify-content:flex-end;padding-block:0 85px}
+  .hero .logo-shot{inset:0 0 auto;width:100%;height:calc(100% - 335px);mask-image:linear-gradient(to bottom,#000 86%,transparent)}
+  .hero-copy{max-width:32rem}
+}
+@media(max-width:370px){
+  .hero-inner{padding-bottom:76px}
+  .hero-actions{column-gap:12px}
+}
+
+.garden-tour[hidden],#main[hidden],.mast[hidden]{display:none}
+.tour-notes{max-width:1430px;padding-block:clamp(54px,8vw,128px)}
+.tour-notes h2{font-size:clamp(46px,6.4vw,94px)}
+.tour-lead{max-width:44em;margin:22px 0 clamp(32px,5vw,75px);font-size:clamp(18px,1.7vw,25px);line-height:1.55;color:var(--muted)}
+.tour-columns{display:grid;grid-template-columns:1fr 1fr;gap:clamp(38px,7vw,110px)}
+.tour-columns h3{padding-bottom:16px;border-bottom:1px solid var(--line);font-size:clamp(30px,3.1vw,48px);line-height:1.1;letter-spacing:-.04em}
+.tour-columns dl>div,.tour-columns li{margin-top:20px}
+.tour-columns dt{font-weight:650;margin-bottom:5px}
+.tour-columns dd,.tour-columns ol{color:var(--muted);line-height:1.65}
+.tour-columns ol{padding-left:1.35em}
+.tour-columns li{padding-left:.35em}
+.tour-columns li::marker{color:var(--green);font-weight:650}
+.tour-brief{margin-top:36px}
+
+.tour-project-name{margin:0 0 12px;font:600 clamp(13px,1.2vw,18px)/1.4 var(--sans);color:var(--muted)}
+.tour-notes,.tour-columns section{text-align:start;min-width:0}
+.tour-notes h2,.tour-notes h3,.gallery-heading h3,.tour-head h1,.yard-heading h2{font-family:var(--serif);font-weight:400;margin-inline:0}
+.tour-notes h3{min-height:2.7em;display:flex;align-items:flex-end}
+.tour-columns dt,.tour-columns dd,.tour-columns li,.tour-project-name,.tour-lead{font-family:var(--sans)}
+.design-keyframes{margin-block:clamp(32px,4vw,56px) clamp(44px,6vw,88px)}
+.design-keyframes h3{display:block;min-height:0;margin:0 0 22px;font-size:clamp(30px,3.1vw,48px);line-height:1.1;letter-spacing:-.04em}
+.keyframe-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,40px) clamp(16px,2vw,28px)}
+.keyframe-grid figure{margin:0}
+.keyframe-grid img{display:block;width:100%;height:auto}
+.keyframe-grid figcaption{padding-top:10px}
+.frame-time{margin-left:6px;color:var(--muted);font-variant-numeric:tabular-nums}
+.keyframe-grid strong{font:600 1rem/1.4 var(--sans)}
+.keyframe-grid p{max-width:47ch;margin:4px 0 0;color:var(--muted);font-size:.9375rem;line-height:1.55}
+@media(max-width:760px){.keyframe-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.keyframe-grid{grid-template-columns:1fr}}
+.yard-scroll,.gallery-film,.tour-track {
+  position:relative;
+  background:#fff;
+  color:var(--ink);
+  scroll-margin:0;
+}
+.yard-scroll.ready,.tour-track.ready {height:600svh}
+.gallery-film.ready {height:240svh}
+
+[data-pin] {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  height:100svh;
+  min-height:250px;
+  padding-block:clamp(8px,1.25svh,18px);
+  gap:clamp(6px,1.25svh,16px);
+}
+[data-scroll-film].ready [data-pin] {position:sticky;top:0}
+.yard-heading,.gallery-heading,.tour-head {
+  width:100%;
+  padding-inline:var(--edge);
+  text-align:center;
+}
+.gallery-heading,.tour-head {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+  gap:12px;
+  align-items:center;
+}
+.gallery-heading>div {grid-column:2}
+.gallery-heading .card-type {margin:0 0 2px;color:var(--muted)}
+.yard-heading h2,.gallery-heading h3,.tour-head h1 {
+  font-size:clamp(32px,min(5.3vw,6.8svh),78px);
+  line-height:1.06;
+  letter-spacing:-.045em;
+  margin:0;
+  text-wrap:balance;
+}
+.yard-stage,.gallery-screen,.tour-screen {
+  display:grid;
+  place-items:center;
+  width:75%;
+  max-height:75svh;
+  flex:0 1 auto;
+  min-height:0;
+}
+.yard-stage video,.gallery-screen video,.tour-screen video {
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:75svh;
+  min-height:0;
+  object-fit:contain;
+  object-position:center;
+}
+.gallery-more,.tour-jump,.tour-back,[data-film-play] {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  border:1px solid #718776;
+  border-radius:24px;
+  background:#fff;
+  color:var(--green);
+  padding:8px 14px;
+  font:600 13px/1.35 var(--sans);
+  white-space:nowrap;
+}
+.gallery-more,.tour-jump {justify-self:end}
+.tour-back {justify-self:start}
+.gallery-more:hover,.tour-jump:hover,.tour-back:hover,[data-film-play]:hover {background:#eef2eb}
+.yard-controls,.gallery-controls,.tour-controls {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(10px,2vw,30px);
+  width:min(75%,760px);
+  font:550 13px/1.4 var(--sans);
+}
+[data-pin] label {display:flex;align-items:center;flex:1;min-width:40px}
+[data-pin] input[type=range] {
+  width:100%;
+  height:38px;
+  border:none;
+  padding:0;
+  background:transparent;
+  accent-color:var(--green);
+  cursor:pointer;
+}
+@media(max-width:760px) {
+  .tour-columns {grid-template-columns:1fr}
+  .tour-notes h3 {min-height:0}
+  .gallery-heading,.tour-head {display:flex;flex-wrap:wrap;justify-content:center;gap:8px 12px}
+  .gallery-heading>div,.tour-head h1 {width:100%}
+  .tour-head h1 {order:-1}
+  .yard-controls,.gallery-controls,.tour-controls {width:min(92%,530px);gap:8px;font-size:12px}
+  .gallery-more,.tour-jump,.tour-back,[data-film-play] {font-size:12px;padding:7px 10px}
+}
+@media(max-height:510px) {
+  [data-pin] {height:auto;min-height:100svh;padding-block:4px;gap:3px}
+  .yard-heading h2,.gallery-heading h3,.tour-head h1 {font-size:clamp(19px,5svh,28px)}
+  .gallery-heading .card-type {display:none}
+  .gallery-heading,.tour-head {display:flex;flex-wrap:nowrap;justify-content:center}
+  .gallery-heading>div,.tour-head h1 {width:auto}
+  .tour-head h1 {order:0}
+  .gallery-more,.tour-jump,.tour-back,[data-film-play] {padding:5px 9px}
+  .yard-stage video,.gallery-screen video,.tour-screen video {max-height:min(75svh,calc(100svh - 86px))}
+}
+@media(prefers-reduced-motion:reduce){
+ [data-scroll-film].ready{height:auto}
+ [data-scroll-film].ready [data-pin]{position:relative;top:0}
+}
+/* Mobile layout, touch controls and safe-area spacing. */
+html{-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+button,a,summary,input[type=range]{touch-action:manipulation}
+.bounds{padding-left:max(var(--edge),env(safe-area-inset-left));padding-right:max(var(--edge),env(safe-area-inset-right))}
+.round,.menu-toggle,.close{min-width:44px;min-height:44px}
+.gallery-more,.tour-jump,.tour-back,[data-film-play],.scroll-cue,.film-link,.save-brief{min-height:44px}
+.tour-detail-nav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+dialog{max-height:calc(100svh - 24px);max-height:calc(100dvh - 24px);overscroll-behavior:contain;scrollbar-gutter:stable}
+dialog .close{position:sticky;top:12px;float:right;margin:12px 12px -56px 0}
+dialog .dialog-copy{padding-top:52px}
+.film-status{margin:0;color:var(--muted);text-align:center;font-size:13px;padding-inline:20px}
+.film-status:empty{display:none}
+[data-film-range]{min-height:44px}
+@media(max-width:820px){
+ .head-actions .pill{min-height:44px}
+ .menu-toggle{width:44px;height:44px}
+ .mobile-nav a{min-height:48px;display:flex;align-items:center}
+}
+@media(max-width:760px){
+ .hero-inner{height:auto;min-height:calc(100svh - 69px);padding-top:calc(56.25vw + 12px);padding-bottom:150px;justify-content:flex-end}
+ .hero .logo-shot{inset:0 0 auto;width:100%;max-width:none;height:auto;aspect-ratio:16/9;object-fit:contain}
+ .hero-foot{display:grid;grid-template-columns:1fr;gap:4px;bottom:max(18px,env(safe-area-inset-bottom))}
+ .hero-foot>.scroll-cue{min-height:32px}
+ .slide-nav{width:100%;gap:8px}
+ .slide-info{flex:1;min-width:0;margin-right:0;display:block}
+ #slide-caption{display:block;font-size:16px;line-height:1.4}
+ .count{display:block;font-size:11px;margin-top:3px}
+ .round{width:44px;height:44px;font-size:20px}
+ .hero h1{font-size:clamp(59px,16.5vw,90px)}
+ .hero-actions{gap:10px 18px}
+ .hero-actions .pill{min-height:46px;font-size:13px}
+ .film-link{font-size:13px}
+ .yard-scroll.ready,.tour-track.ready{height:260svh}
+ .gallery-film.ready{height:auto}
+ [data-pin]{height:auto;min-height:min(100svh,660px);padding-block:28px;gap:20px}
+ .yard-stage,.gallery-screen,.tour-screen{width:calc(100% - 28px);max-height:65svh}
+ .yard-stage video,.gallery-screen video,.tour-screen video{max-height:65svh}
+ .yard-heading h2,.gallery-heading h3,.tour-head h1{font-size:clamp(30px,8vw,44px)}
+ .yard-controls,.gallery-controls,.tour-controls{width:calc(100% - 32px);display:grid;grid-template-columns:1fr auto;gap:2px 16px}
+ [data-pin] label{grid-column:1/-1;grid-row:1;width:100%}
+ [data-film-play]{min-width:108px;padding:10px 14px;font-size:13px}
+ .gallery-controls>.scroll-cue,.yard-controls>.scroll-cue,.tour-controls>.scroll-cue{justify-self:start;font-size:12px}
+ .gallery-more,.tour-back,.tour-jump{font-size:13px;padding:10px 15px}
+ .section-space{padding-block:56px}
+ .project-cue{margin-left:0;display:flex;width:max-content;max-width:100%;margin-top:10px}
+ .footer-wrap{align-items:start}
+ .footer-contact{overflow-wrap:anywhere}
+ dialog{max-width:calc(100% - 24px)}
+ .dialog-copy h2{font-size:42px}
+ .inquiry-actions{align-items:stretch;gap:8px}
+ .inquiry-actions .pill{width:100%}
+ .save-brief{width:100%}
+}
+@media(max-width:370px){
+ .header-inner{gap:4px}.brand{width:112px}.head-actions .pill{padding:0 10px;font-size:11px;gap:5px}
+ .hero h1{font-size:59px}.hero-intro{font-size:16px}
+ .hero-actions{gap:5px 12px}.hero-actions .pill{font-size:12px;padding:0 14px}
+ .film-link{font-size:12px}.play-icon{width:24px;height:24px}
+ .tour-head,.gallery-heading{padding-inline:16px}
+ .footer-wrap{grid-template-columns:minmax(0,1fr) auto;gap:6px 8px}.footer-contact{font-size:12px}
+ .dialog-copy h2{font-size:36px}
+}
+@media(max-height:510px) and (min-width:621px){
+ [data-pin]{min-height:100svh;padding-block:10px;gap:6px}
+ .yard-stage video,.gallery-screen video,.tour-screen video{max-height:calc(100svh - 145px)}
+ .yard-heading h2,.gallery-heading h3,.tour-head h1{font-size:24px}
+ .yard-controls,.gallery-controls,.tour-controls{display:flex;width:min(92%,760px)}
+ [data-pin] label{width:auto}
+}
+@media(prefers-reduced-motion:reduce){[data-scroll-film].ready{height:auto}}
+
+
+/* Phone films fill the width and flow directly into the next garden. */
+@media(max-width:760px),(max-width:940px) and (max-height:510px){
+ .hero-actions>a[href="#gardens"]{display:none}
+ .gallery-film,.gallery-film.ready{height:auto}
+ .gallery-film [data-pin],.gallery-film.ready [data-pin]{position:relative;top:auto;min-height:0;height:auto;padding-block:22px 28px;gap:14px}
+ .yard-stage,.gallery-screen,.tour-screen{width:100%;max-height:none}
+ .yard-stage video,.gallery-screen video,.tour-screen video{width:100%;height:auto;max-height:none;object-fit:contain}
+ .gallery-heading{padding-inline:18px}
+ .gallery-controls{margin-top:0}
+}
+
+
+/* Each house stays in the viewport for its own scroll-driven walkthrough.
+   The extra section height is scroll distance, not empty space between houses. */
+[data-house-scroll].ready{height:480svh}
+[data-house-scroll].ready [data-pin]{
+  position:sticky;top:0;height:100svh;min-height:0;
+  --film-ui-space:160px;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  padding-block:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-bottom));
+  gap:12px;
+}
+[data-house-scroll].ready :is(.gallery-screen,.tour-screen){height:auto;max-height:calc(100svh - var(--film-ui-space));min-height:0}
+[data-house-scroll].ready :is(.gallery-screen,.tour-screen) video{height:auto;max-height:calc(100svh - var(--film-ui-space));object-fit:contain}
+[data-house-scroll] .film-status:not(:empty){position:absolute;bottom:112px;left:0;right:0;pointer-events:none}
+@media(max-width:760px),(max-width:940px) and (max-height:510px){
+  [data-house-scroll].ready{height:420svh}
+  [data-house-scroll].ready [data-pin]{--film-ui-space:240px;gap:8px;padding-block:max(10px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-bottom))}
+  [data-house-scroll].ready :is(.gallery-screen,.tour-screen){width:100%}
+}
+@media(max-height:510px){
+  [data-house-scroll].ready [data-pin]{--film-ui-space:140px}
+}
+@media(prefers-reduced-motion:reduce){
+  [data-house-scroll].ready{height:auto}
+  [data-house-scroll].ready [data-pin]{position:relative;height:auto}
+}
+
+
+/* Dark architectural backdrop connects the films and compact value statements. */
+#main :is(.yard-scroll,.gallery,.gallery-film){
+  --ink:#eef5f0;--green:#bce9cf;--muted:#afc4b8;
+  color:var(--ink);background:#091410;
+}
+#main :is(.yard-scroll,.gallery-film) [data-pin]{
+  background:
+    radial-gradient(ellipse at 88% 16%,#39755c24,transparent 57%),
+    linear-gradient(#c9f3df06 1px,transparent 1px),
+    linear-gradient(90deg,#c9f3df06 1px,transparent 1px),#091410;
+  background-size:auto,48px 48px,48px 48px,auto;
+}
+#main [data-house-scroll].ready [data-pin]{
+  height:auto;min-height:0;justify-content:flex-start;--film-ui-space:200px;
+  padding-block:18px;gap:10px;
+}
+#main :is(.yard-stage,.gallery-screen){width:94%}
+#main :is(.yard-stage,.gallery-screen) video{
+  border:1px solid #8ab69c32;box-shadow:0 18px 56px #0005;
+}
+#main #yard-build .yard-stage{width:100%;background:#fff}
+#main #yard-build .yard-stage video{background:#fff;border:0;box-shadow:none}
+#main .gallery-heading .card-type{color:#a5c2b2;letter-spacing:.23em}
+#main :is(.gallery-more,[data-film-play]){
+  color:#e7f4ec;background:#14291f;border-color:#8fb7a15c;
+}
+#main :is(.gallery-more,[data-film-play]):hover{background:#254133;border-color:#b4e3c9}
+#main :is(.yard-scroll,.gallery-film) input[type=range]{accent-color:#bce9cf}
+#main :is(.yard-scroll,.gallery-film) :is(a,button,input):focus-visible{outline-color:#d7f4ac}
+.garden-words{
+  position:relative;isolation:isolate;display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;
+  gap:24px;padding:30px max(22px,4vw);color:#f0f6f2;
+  background:
+    radial-gradient(ellipse at 20% 100%,#4b967233,transparent 64%),
+    linear-gradient(135deg,#b7edce0b 1px,transparent 1px),#0a1813;
+  background-size:auto,32px 32px,auto;
+  border-block:1px solid #b8e9d022;scroll-margin-top:0;
+}
+.garden-words::before{
+  content:"";position:absolute;top:-1px;left:4vw;right:4vw;height:1px;
+  background:linear-gradient(90deg,transparent,#c5e994aa,#86cab1aa,transparent);
+}
+.garden-words p{
+  margin:0;font-family:var(--sans);font-weight:600;font-style:normal;
+  font-size:clamp(28px,5.6vw,90px);line-height:1.08;
+  letter-spacing:-.055em;white-space:nowrap;
+}
+.garden-words p:last-child{justify-self:end;color:#bce3c9}
+.garden-words--long p{font-size:clamp(24px,4.65vw,75px)}
+@media(max-width:760px){
+  #main [data-house-scroll].ready [data-pin]{--film-ui-space:240px;padding-block:16px 20px;gap:8px}
+  #main :is(.yard-stage,.gallery-screen){width:100%}
+  .garden-words{grid-template-columns:1fr;padding:24px 20px;gap:7px}
+  .garden-words p{font-size:13.7vw}
+  .garden-words--long p{font-size:10.9vw}
+}
+@media(max-height:510px){
+  #main [data-house-scroll].ready [data-pin]{--film-ui-space:140px;padding-block:8px;gap:6px}
+}
+
+/* Value words belong to the closing frames of the outgoing house. */
+.house-word-slot{display:grid;grid-template-rows:1fr;width:100%;flex-shrink:0}
+.house-word-clip{min-height:0;overflow:hidden}
+#main .has-ending-words.ready [data-pin]{
+  --ending-base:210px;
+  --film-ui-space:calc(var(--ending-base) + var(--ending-space,0px));
+}
+.has-ending-words.ready .house-word-slot{
+  grid-template-rows:var(--word-track,0fr);opacity:var(--word-open,0);
+  transition:grid-template-rows .12s linear,opacity .12s linear;
+}
+
+@media(max-width:760px){#main .has-ending-words.ready [data-pin]{--ending-base:280px}}
+@media(max-height:510px){#main .has-ending-words.ready [data-pin]{--ending-base:140px}}
+@media(prefers-reduced-motion:reduce){
+  .house-word-slot,.house-word-slot p{transition:none!important;filter:none!important;transform:none!important}
+}
+
+
+/* Clean lettering remains readable as the video fades. */
+#main .has-ending-words{overflow-anchor:none}
+#main .has-ending-words [data-pin]{isolation:isolate}
+.has-ending-words :is(.gallery-heading,.gallery-controls){position:relative;z-index:3}
+.has-ending-words .house-word-slot{transition:none}
+.has-ending-words .garden-words{grid-template-columns:1fr;gap:1px;padding:22px max(22px,4vw);isolation:auto}
+.has-ending-words .garden-words p{
+  justify-self:start;font-size:clamp(30px,6vw,92px);font-weight:700;line-height:1.06;
+  opacity:var(--letter-type-opacity,1);transform:none;filter:none;transition:none;
+}
+@media(max-width:760px){
+  .has-ending-words .garden-words{padding:18px 20px;gap:3px}
+  .has-ending-words .garden-words p{font-size:9.8vw;letter-spacing:-.045em}
+  #main .has-ending-words.ready [data-pin]{--ending-base:240px}
+}
+@media(max-height:510px){
+  .has-ending-words .garden-words{padding-block:10px}
+  .has-ending-words .garden-words p{font-size:clamp(23px,6vh,38px)}
+}
+
+/* Retain the closing phrase at the same screen center. */
+#main .has-ending-words.ready [data-pin].letter-ending-active{
+  height:100svh;min-height:100svh;
+}
+.has-ending-words.ready .house-word-slot{
+  position:absolute;left:0;top:50%;transform:translateY(-50%);
+  display:block;z-index:3;pointer-events:none;
+}
+.has-ending-words.ready .garden-words{background:transparent;border:0}
+.has-ending-words.ready .garden-words::before{display:none}
+.has-ending-words.ready .garden-words p{justify-self:center;text-align:center}
+.letter-ending-active .gallery-controls{
+  position:absolute;left:50%;bottom:max(18px,env(safe-area-inset-bottom));
+  transform:translateX(-50%);
+}
+
+/* Sculpted letters with black-and-gold outlines. */
+.has-ending-words .house-word-clip{overflow:visible}
+.has-ending-words .garden-words{
+  grid-template-columns:minmax(0,1fr);gap:clamp(8px,1vw,18px);
+  padding:24px clamp(14px,2vw,40px);
+}
+.has-ending-words .garden-words p{
+  position:relative;isolation:isolate;line-height:1.02;font-weight:500;
+  font-family:"Century Elegance","Baskerville","Palatino Linotype",Georgia,serif;
+  white-space:nowrap;letter-spacing:.025em;text-transform:uppercase;
+}
+.word-face{
+  position:relative;display:block;z-index:3;
+  color:#f4f7df;
+  background:linear-gradient(173deg,#fffef6 7%,#f1f6df 28%,#bacdb7 47%,#f9ffe8 51%,#d7e7c4 68%,#87a58a 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  -webkit-text-stroke:.003em #10110b;
+}
+.word-outline{position:absolute;inset:0;pointer-events:none;user-select:none;color:transparent;-webkit-text-fill-color:transparent;paint-order:stroke fill}
+.word-outline--black{z-index:1;-webkit-text-stroke:.054em #050705}
+.word-outline--gold{z-index:2;-webkit-text-stroke:.028em #d7b15d}
+.word-depth{
+  position:absolute;inset:0;z-index:0;color:#607d6b;pointer-events:none;user-select:none;
+  text-shadow:
+    .005em .008em 0 #b8cbb1,
+    .010em .016em 0 #8ba68f,
+    .015em .024em 0 #65816d,
+    .020em .032em 0 #4f6c59,
+    .025em .040em 0 #3d5848,
+    .030em .048em 0 #2d4438,
+    .035em .056em 0 #20372b,
+    .040em .064em 0 #172c22,
+    .045em .075em .018em #000b,
+    .070em .120em .075em #000a,
+    .100em .180em .160em #0008;
+}
+.garden-words p:last-child .word-face{
+  background-image:linear-gradient(173deg,#edfff3 6%,#caf3d3 29%,#8ebd9e 47%,#e2ffdb 51%,#a4d5ac 70%,#4d8569 100%);
+  -webkit-text-stroke:.003em #10110b;
+}
+.letter-ending-active .letter-ending-scene,.letter-ending-active .garden-words p{will-change:opacity}
+.handwriting-word{display:none}
+@media(min-width:761px){
+  .has-ending-words .garden-words{gap:22px;padding:32px 24px;justify-items:center}
+  .has-ending-words .garden-words p{line-height:1;letter-spacing:0;text-transform:none}
+  .has-ending-words .garden-words p.has-handwriting :is(.word-depth,.word-outline,.word-face){display:none}
+  .has-ending-words .handwriting-word{display:block;overflow:visible;max-width:100%}
+}
+@media(max-height:510px){.has-ending-words .garden-words{padding-block:12px;gap:8px}}
+
+/* Between-film display face: lining numerals keep numbers at capital height in DOM and canvas. */
+@font-face{
+  font-family:"Century Elegance";src:url("assets/cormorant-garamond-medium-lining-latin.woff") format("woff");
+  font-style:normal;font-weight:500;font-display:swap;
+}
+.letter-ending-scene{
+  position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:url("assets/ending-landscape-outline.svg") center / cover no-repeat;
+  opacity:var(--letter-scene-opacity,0);
+}
+@media(max-width:760px){
+  .letter-ending-scene{background-image:url("assets/ending-landscape-outline-mobile.svg")}
+}
+
+/* Keep the completed logo above the slow-motion reel. */
+.hero-logo-lockup{
+  position:absolute;z-index:0;right:7%;top:50%;width:44%;height:auto;
+  transform:translateY(-50%);pointer-events:none;opacity:0;
+  /* Trim only the empty outer margin to exclude fractional SVG filter seams. */
+  background:transparent;overflow:hidden;
+  -webkit-clip-path:inset(2px);clip-path:inset(2px);
+  transition:opacity .75s ease;
+}
+.hero[data-film="landscape"] .hero-logo-lockup{opacity:1}
+.hero[data-film="landscape"] .logo-shot{visibility:hidden;background:transparent}
+.hero .reel-shot[data-title="Laying fresh sod"]{object-position:80% center}
+@media(min-width:761px){.hero[data-film="landscape"] .hero-copy{max-width:43%}}
+@media(max-width:760px){
+  .hero-logo-lockup{top:28.125vw;right:10%;width:80%}
+  .hero .reel-shot[data-title="Laying fresh sod"]{object-position:83% center}
+}
+@media(prefers-reduced-motion:reduce){.hero-logo-lockup{transition:none}}
+
+
+/* Carry the mobile film presentation through the desktop experience. */
+@media(min-width:761px){
+ #main :is(.yard-stage,.gallery-screen),.tour-screen{width:100%}
+ .yard-scroll.ready{height:260svh}
+ [data-house-scroll].ready{height:420svh}
+ #main [data-house-scroll].ready [data-pin]{padding-block:12px;gap:8px;--film-ui-space:164px}
+ #main .has-ending-words.ready [data-pin]{--ending-base:164px}
+ .gallery-heading h3,.tour-head h1{font-size:clamp(34px,4vw,56px)}
+ .gallery-heading{padding-inline:clamp(22px,3vw,58px)}
+ .gallery-controls{margin:0}
+}
+@media(min-width:1024px){
+ .hero .logo-shot{right:0;width:64%;max-width:none}
+ .hero[data-film="logo"] .hero-copy,.hero[data-film="landscape"] .hero-copy{max-width:36%}
+ .hero h1{font-size:clamp(76px,7.4vw,136px)}
+ .hero-logo-lockup{right:5%;width:54%}
+}
+@media(min-width:761px) and (max-height:510px){
+ #main [data-house-scroll].ready [data-pin]{padding-block:8px;gap:6px;--film-ui-space:112px}
+ #main .has-ending-words.ready [data-pin]{--ending-base:112px}
+ .gallery-heading h3,.tour-head h1{font-size:24px}
+}
+@media(prefers-reduced-motion:reduce){
+ .yard-scroll.ready,[data-house-scroll].ready{height:auto}
+}
+
+
+/* Stable panels keep the scroll geometry unchanged when the lettering appears. */
+#main [data-house-scroll].ready [data-pin],
+#main .has-ending-words.ready [data-pin].letter-ending-active{
+  height:100svh;min-height:100svh;justify-content:flex-start;
+}
+#main .has-ending-words.ready .gallery-controls{
+  position:absolute;left:50%;bottom:max(12px,env(safe-area-inset-bottom));
+  transform:translateX(-50%);
+}
+/* A three-pixel track, with comfortable invisible touch targets. */
+:is(.yard-controls,.gallery-controls,.tour-controls){
+  display:flex;align-items:center;justify-content:center;
+  width:min(calc(100% - 32px),560px);gap:8px;margin:0;flex-shrink:0;
+}
+:is(.yard-controls,.gallery-controls,.tour-controls)>[data-film-play]{
+  order:0;display:inline-flex;width:48px;min-width:48px;min-height:44px;
+  padding:0 4px;border:0;background:transparent;font-size:11px;
+}
+:is(.yard-controls,.gallery-controls,.tour-controls)>label{
+  order:1;display:flex;flex:1;min-width:60px;width:auto;
+}
+:is(.yard-controls,.gallery-controls,.tour-controls)>.scroll-cue{
+  order:2;min-height:44px;gap:5px;font-size:11px;white-space:nowrap;
+}
+[data-pin] input[data-film-range]{
+  appearance:none;-webkit-appearance:none;height:44px;min-height:44px;
+  background:transparent;color:var(--green);touch-action:pan-y;
+}
+[data-film-range]::-webkit-slider-runnable-track{height:3px;border-radius:3px;background:#8eac9c80}
+[data-film-range]::-webkit-slider-thumb{
+  -webkit-appearance:none;width:10px;height:10px;border-radius:50%;
+  margin-top:-3.5px;background:currentColor;border:0;
+}
+[data-film-range]::-moz-range-track{height:3px;border-radius:3px;background:#8eac9c80}
+[data-film-range]::-moz-range-thumb{width:10px;height:10px;border:0;border-radius:50%;background:currentColor}
+@media(prefers-reduced-motion:reduce){
+  #main [data-house-scroll] [data-pin]{height:auto;min-height:0}
+}
+
+/* The film controller supplies motion; native focus scrolling stays immediate. */
+html{scroll-behavior:auto}
+
+/* One stationary stage for all three garden films. */
+#main .garden-sequence{padding:0;position:relative;overflow-anchor:none;background:#091410}
+#main .garden-sequence.ready{height:1280svh}
+.garden-sequence-pin{position:sticky;top:0;height:100svh;min-height:0;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 85% 15%,#214b3633,transparent 60%),#091410}
+#main .garden-sequence [data-garden-scene]{position:absolute;inset:0;height:100%;margin:0;padding:0;visibility:hidden;background:transparent;pointer-events:none}
+#main .garden-sequence [data-garden-scene][aria-hidden="false"]{pointer-events:auto}
+.garden-scene-inner{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding:14px 0 90px;gap:12px}
+.garden-sequence .gallery-heading{width:100%;padding-inline:clamp(20px,3vw,58px);position:relative;z-index:3}
+#main .garden-sequence .gallery-screen{width:100%;height:calc(100svh - 190px);max-height:none;display:grid;place-items:center;flex:1;min-height:0}
+#main .garden-sequence .gallery-screen video{width:100%;height:100%;max-height:100%;object-fit:contain;border:0;box-shadow:none}
+.garden-sequence .house-word-slot{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;opacity:0;z-index:3}
+.garden-sequence .letter-ending-scene{z-index:2;opacity:0}
+.garden-sequence .letter-ending-scene::before{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background-image:linear-gradient(#b0d6bd09 1px,transparent 1px),linear-gradient(90deg,#b0d6bd09 1px,transparent 1px),linear-gradient(#b0d6bd0b 1px,transparent 1px),linear-gradient(90deg,#b0d6bd0b 1px,transparent 1px);
+ background-size:32px 32px,32px 32px,160px 160px,160px 160px;
+ -webkit-mask-image:radial-gradient(ellipse at center,#000 15%,transparent 80%);mask-image:radial-gradient(ellipse at center,#000 15%,transparent 80%);
+}
+#main .garden-sequence .garden-words{display:grid;grid-template-columns:1fr;gap:8px;width:min(82%,950px);padding:18px 0;border:0;background:transparent;text-align:center}
+.garden-sequence .garden-words::before{display:none}
+#main .garden-sequence .garden-words p{font-family:var(--serif);font-weight:400;font-style:normal;font-size:clamp(34px,6.2vw,94px);line-height:1.1;letter-spacing:-.045em;text-transform:none;white-space:nowrap;justify-self:center;color:#fff5dc;opacity:1;-webkit-text-stroke:.3px #cdb06c;text-shadow:0 2px 2px #000,0 8px 30px #0008}
+.garden-particles{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.sequence-controls{position:absolute;bottom:max(10px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(calc(100% - 32px),620px);z-index:6;color:#c4dacd;text-align:center}
+.sequence-label{display:block;font-size:10px;letter-spacing:.08em;margin-bottom:2px}
+.sequence-track{display:flex;align-items:center;gap:10px}
+.sequence-track button{font-size:11px;min-height:44px;width:48px;padding:0;background:transparent;color:#e7f4ec}
+.sequence-track label{flex:1;min-width:40px}
+.sequence-track .scroll-cue{font-size:11px;color:#c4dacd}
+.sequence-status{font-size:11px;min-height:0}
+.sequence-status:empty{display:none}
+[data-sequence-range]{appearance:none;-webkit-appearance:none;width:100%;height:44px!important;background:transparent!important;border:0;padding:0;color:#bce9cf}
+[data-sequence-range]::-webkit-slider-runnable-track{height:3px;border-radius:3px;background:#8eac9c80}
+[data-sequence-range]::-webkit-slider-thumb{-webkit-appearance:none;width:10px;height:10px;border-radius:50%;margin-top:-3.5px;background:currentColor;border:0}
+[data-sequence-range]::-moz-range-track{height:3px;border-radius:3px;background:#8eac9c80}
+[data-sequence-range]::-moz-range-thumb{width:10px;height:10px;border:0;border-radius:50%;background:currentColor}
+.hero[data-film="landscape"] .logo-shot{display:none!important;opacity:0!important;mask-image:none!important;-webkit-mask-image:none!important}
+.hero[data-film="landscape"] .logo-backdrop{visibility:hidden;background:transparent;transition:none}
+.hero-logo-lockup{border:0;outline:0;box-shadow:none}
+@media(max-width:760px){
+ #main .garden-sequence.ready{height:1210svh}
+ .garden-scene-inner{padding-top:18px;gap:12px;padding-bottom:92px}
+ .garden-sequence .gallery-heading{padding-inline:18px}
+ #main .garden-sequence .gallery-screen{height:auto;flex:1;align-items:center}
+ #main .garden-sequence .gallery-screen video{width:100%;height:auto;max-height:calc(100svh - 230px)}
+ #main .garden-sequence .garden-words{width:92%;gap:10px}
+ #main .garden-sequence .garden-words p{font-size:clamp(30px,9.6vw,56px)}
+}
+@media(max-height:510px){
+ .garden-scene-inner{padding-top:7px;padding-bottom:66px;gap:6px}
+ #main .garden-sequence .gallery-heading h3{font-size:26px}
+ .garden-sequence .gallery-heading .card-type{display:none}
+ #main .garden-sequence .gallery-screen video{max-height:calc(100svh - 120px)}
+ #main .garden-sequence .garden-words p{font-size:clamp(26px,9vh,48px)}
+}
+@media(prefers-reduced-motion:reduce){
+ #main .garden-sequence{height:auto}
+ .garden-sequence-pin{position:relative;height:auto;overflow:visible}
+ #main .garden-sequence [data-garden-scene]{position:relative;height:auto;visibility:visible}
+ .garden-scene-inner{position:relative;padding-bottom:32px}
+ .garden-sequence .house-word-slot{position:relative;opacity:1}
+ .garden-sequence .sequence-controls,.garden-particles,.garden-sequence .letter-ending-scene{display:none}
+}
+
+/* Keep the whole film visible within the homepage, including its final wordmark. */
+.logo-intro{position:relative;width:100%;height:56.25vw;overflow:hidden;background:#e2dbd0;transition:height .6s ease,opacity .45s ease}
+.logo-intro .logo-shot{width:100%;height:100%;object-fit:cover;z-index:0;opacity:1}
+.logo-intro.is-finished{height:0;opacity:0;pointer-events:none}
+.hero .hero-image{opacity:1}
+.intro-controls{position:absolute;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:1;display:flex;gap:10px}
+.intro-controls button{min-height:44px;padding:10px 16px;border:1px solid #30493950;border-radius:30px;background:#f6f3ebe6;color:var(--green);font-size:14px}
+@media(prefers-reduced-motion:reduce){.logo-intro,.logo-intro.is-finished{transition:none}}
+@media(max-width:760px){
+ /* Place touch controls below the film and let the headline follow the intro. */
+ .logo-intro{height:calc(56.25vw + 48px)}
+ .logo-intro .logo-shot{height:auto;aspect-ratio:16/9;object-fit:contain}
+ .intro-controls{inset:auto 0 0;justify-content:flex-end;align-items:center;height:48px;padding:0 max(12px,env(safe-area-inset-right));gap:8px;background:var(--paper)}
+ .intro-controls button{font-size:14px;padding:0 12px;min-height:44px;border:0;background:transparent}
+ .hero-inner{height:auto;min-height:0;justify-content:flex-start;gap:24px;padding-block:clamp(24px,6vw,42px) 20px}
+ .hero-foot{position:static}
+ .hero-copy{max-width:100%}
+}
+</style>
+<style>@media(min-width:821px) and (max-width:1050px){.header-inner{gap:12px}.header-inner .brand{width:140px}.desktop-nav{gap:12px;font-size:14px}.head-actions .pill{padding-inline:12px}}</style><link rel="stylesheet" href="assets/site-navigation.css"><link rel="canonical" href="https://century-landscapes.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GO Panorama Landscaping">
+<meta property="og:title" content="GO Panorama Landscaping — Landscape Design &amp; Build">
+<meta property="og:description" content="Explore gardens, stonework and outdoor living with GO Panorama Landscaping. Find a design direction and shape a brief for your own landscape.">
+<meta property="og:url" content="https://century-landscapes.com/">
+<meta property="og:image" content="https://century-landscapes.com/assets/real-work/front-yard-turf-beds.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/local-trust.css">
+<script src="assets/business.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="mast" id="top">
     <div class="bounds header-inner">
-      <a class="brand" href="#top" aria-label="Century Landscapes home"><img data-defer-src="assets/wordmark.webp" alt="Century Landscapes" width="648" height="220"></a>
-      <nav class="desktop-nav" aria-label="Main navigation"><a href="#gardens">Gardens</a><a href="#services">Services</a><a href="#approach">Our approach</a><a href="reviews.html">Reviews</a><a href="before-and-after.html">Work Catalogue</a></nav>
-      <div class="head-actions"><button class="pill dark start-project">Start a project <span aria-hidden="true">↗</span></button><button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><i></i><i></i></button></div>
+      <a class="brand" href="#top" aria-label="GO PANORAMA LANDSCAPING home"><img src="assets/go-panorama-header-spaced.webp?v=go-panorama-uppercase-20261208" alt="GO PANORAMA LANDSCAPING" width="638" height="180"></a>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="#real-work">Our work</a><a href="#what-we-build">Services</a><a href="#approach">How we work</a><a href="reviews.html">Reviews</a><a href="yard-studio.html">Yard Studio</a><a href="yard-studio.html?portal=client">Client Portal</a></nav>
+      <div class="head-actions"><a class="home-button" href="/">Home</a><a class="pill dark" href="contact.html">Request a Quote</a><button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><i></i><i></i></button></div>
     </div>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="#gardens">Gardens</a><a href="#services">Services</a><a href="#approach">Our approach</a><a href="#questions">Questions</a><a href="reviews.html">Reviews</a><a href="before-and-after.html">Work Catalogue</a></nav>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="#real-work">Our work</a><a href="#what-we-build">What we build</a><a href="contact.html">Request a quote</a><a href="#gardens">Design previews</a><a href="work-details.html">Work details</a><a href="#services">Services</a><a href="#approach">Our approach</a><a href="#questions">Questions</a><a href="yard-studio.html">Panorama Yard Studio</a><a href="yard-studio.html?portal=client">Client Portal</a><a href="reviews.html">Reviews</a><a href="before-and-after.html">Work Catalogue</a></nav>
   </header>
   <main id="main">
-    <section class="hero" data-film="logo" aria-labelledby="hero-title">
-      <img class="hero-image active" data-defer-src="assets/terrace.webp" alt="" width="1024" height="510">
+  <section id="logo-intro" class="logo-intro" aria-label="GO PANORAMA LANDSCAPING logo animation">
+    <video class="reel-shot logo-shot active" data-title="GO PANORAMA LANDSCAPING" src="assets/go-panorama-stone-intro.mp4" data-rate="1.5" muted playsinline preload="auto" poster="assets/go-panorama-logo-original-start.jpg" aria-hidden="true"></video>
+    <div class="intro-controls"><button id="intro-motion" type="button">Pause animation</button><button id="intro-skip" type="button">Skip intro</button></div>
+  </section>
+  <noscript><style>.logo-intro{display:none}</style></noscript>
+    <section class="hero" data-film="landscape" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/683efefa4496.webp" alt="" width="1024" height="510">
       <div class="logo-backdrop" aria-hidden="true"></div>
-      <video class="reel-shot logo-shot active" data-title="Century Landscapes" src="assets/century-construction.mp4" data-rate="1" muted playsinline preload="auto" poster="assets/film-poster.webp" aria-hidden="true"></video>
-      <video class="reel-shot" data-title="Laying fresh sod" data-src="https://videos.pexels.com/video-files/5492766/5492766-uhd_2560_1440_30fps.mp4" data-rate="0.65" data-start="0.3" data-stop="4.3" muted playsinline preload="none" aria-hidden="true"></video>
+      <video class="reel-shot" data-title="Laying fresh sod" data-src="https://videos.pexels.com/video-files/5492766/5492766-uhd_2560_1440_30fps.mp4" data-rate="0.65" data-start="2" data-stop="6" muted playsinline preload="none" aria-hidden="true"></video>
       <video class="reel-shot" data-title="Planting a young tree" data-src="https://videos.pexels.com/video-files/8544142/8544142-hd_1920_1080_25fps.mp4" data-rate="0.70" data-start="1" data-stop="5.3" muted playsinline preload="none" aria-hidden="true"></video>
       <video class="reel-shot" data-title="Setting the pavers" data-src="https://cdn.pixabay.com/video/2023/05/18/163640-828210290_large.mp4" data-rate="0.65" data-start="0.4" data-stop="4.4" muted playsinline preload="none" aria-hidden="true"></video>
       <video class="reel-shot" data-title="The finished courtyard" data-src="https://videos.pexels.com/video-files/18531282/18531282-uhd_2560_1440_60fps.mp4" data-rate="0.50" data-start="0.5" data-stop="3.8" muted playsinline preload="none" aria-hidden="true"></video>
       <div class="bounds hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow light"><span class="rule"></span> Landscape design &amp; build</p>
-          <h1 id="hero-title">At home,<br><em>outdoors.</em></h1>
-          <p class="hero-intro">Gardens, stonework and outdoor rooms shaped around the way you live.</p>
-          <div class="hero-actions"><a class="pill ivory" href="#gardens">Explore the gardens <span aria-hidden="true">↗</span></a><button id="open-film" class="film-link"><span class="play-icon" aria-hidden="true">▶</span> Replay logo film</button></div>
+          <p class="eyebrow light"><span class="rule"></span> San Jose landscape design &amp; build</p>
+          <h1 id="hero-title">Designs<br><em>With You in Mind</em></h1>
+          <p class="hero-intro">Patios, paver paths, planting, turf and irrigation for homes across the South Bay and greater Bay Area. We sketch it with you, show you a render, then build it.</p>
+          <div class="hero-actions"><a class="pill ivory" href="contact.html">Get a free quote <span aria-hidden="true">↗</span></a><a class="hero-call" data-biz="phone" href="#" hidden></a><button id="open-film" class="film-link"><span class="play-icon" aria-hidden="true">▶</span> Replay logo film</button></div>
         </div>
         <div class="hero-foot">
           <a class="scroll-cue" href="#yard-build" aria-label="Scroll to explore the garden design"><span class="cue-arrow" aria-hidden="true">↓</span> Scroll to explore</a>
           <div class="slide-nav" role="group" aria-label="Landscape film controls">
-            <div class="slide-info"><span id="slide-caption">Century Landscapes</span><span class="count"><b id="slide-index">01</b> / 05</span></div>
+            <div class="slide-info"><span id="slide-caption">GO PANORAMA LANDSCAPING</span><span class="count"><b id="slide-index">01</b> / 05</span></div>
             <button id="slide-motion" class="round" aria-label="Pause homepage reel"><span aria-hidden="true">Ⅱ</span></button><button class="round slide-prev" aria-label="Previous film shot">←</button><button class="round slide-next" aria-label="Next film shot">→</button>
           </div>
         </div>
+      </div>
+    </section>
+    <section class="trust-bar" aria-label="Why homeowners choose GO Panorama">
+      <ul>
+        <li><span class="stars" aria-hidden="true">★★★★★</span> <a href="reviews.html">15 five-star reviews on Yelp</a></li>
+        <li>30 years of experience</li>
+        <li>Same-day design renders</li>
+        <li data-biz-wrap><span>Serving <span data-biz="serviceArea">the South Bay and greater Bay Area</span></span></li>
+        <li data-biz-wrap hidden><span><span data-biz-standing>Licensed</span> · <span data-biz="license"></span></span></li>
+      </ul>
+    </section>
+    <section class="real-work" id="real-work" aria-labelledby="real-work-title">
+      <div class="gp-section">
+        <div class="gp-head">
+          <h2 id="real-work-title">Real yards, <em>finished.</em></h2>
+          <p>No staging, no renders. These are phone photos our clients posted on Yelp after we finished their projects.</p>
+        </div>
+        <ul class="real-work-grid">
+          <li><figure><img src="assets/real-work/curved-paver-walkway.webp" alt="New concrete paver walkway following the curve along the side of a house" width="720" height="900" loading="lazy" decoding="async"><figcaption><b>Curved paver walkway</b>Decomposed granite swapped for pavers that keep the original curves. Eric O.</figcaption></figure></li>
+          <li><figure><img src="assets/real-work/front-yard-turf-beds.webp" alt="Front yard with new turf, stepping pads and planting beds beside fresh concrete steps" width="720" height="900" loading="lazy" decoding="async"><figcaption><b>Turf, beds &amp; drip irrigation</b>New turf and consolidated drip zones, worked around the existing stepping stones. Jen L.</figcaption></figure></li>
+          <li><figure><img src="assets/real-work/concrete-patio.webp" alt="New patio between a white wall and a redwood fence" width="720" height="900" loading="lazy" decoding="async"><figcaption><b>Patio &amp; picket fence</b>Old decking out, a new concrete patio in, finished on schedule. Richard S.</figcaption></figure></li>
+          <li><figure><img src="assets/real-work/garden-path-care.webp" alt="Herringbone paver path through mature planting beds" width="720" height="900" loading="lazy" decoding="async"><figcaption><b>Four years of garden care</b>Lawn, shrubs, orchard, irrigation and a fountain, looked after season by season. M G.</figcaption></figure></li>
+        </ul>
+        <p class="real-work-note"><a class="gp-link" href="before-and-after.html">See more before &amp; after photos</a></p>
       </div>
     </section>
     <section class="yard-scroll" id="yard-build" data-scroll-film data-auto-film="gardens" aria-labelledby="yard-title">
       <div class="yard-pin" data-pin>
         <header class="yard-heading"><h2 id="yard-title">Watch a garden <em>take shape.</em></h2></header>
         <div class="yard-stage">
-          <video id="yard-film" data-film-video data-src="assets/garden-design-to-build.mp4" muted playsinline preload="none" data-defer-poster="assets/garden-design-sketch.webp" aria-label="An annotated garden sketch becomes a rendering, then a garden with a curved stone path, lawn and timber pergola." width="960" height="960"></video>
+          <video id="yard-film" data-film-video data-src="assets/638052646407-scroll.mp4" muted playsinline preload="none" poster="assets/a053b023e1d6.webp" aria-label="An annotated garden sketch becomes a rendering, then a garden with a curved stone path, lawn and timber pergola." width="960" height="960"></video>
         </div>
         <div class="yard-controls">
           <a class="scroll-cue" href="#terrace-garden-tour-film" aria-label="Keep scrolling to the Terrace House"><span class="cue-arrow" aria-hidden="true">↓</span> Keep scrolling</a>
           <label class="yard-slider"><span class="sr-only">Garden design and construction progress</span><input id="yard-range" data-film-range type="range" min="0" max="347" step="1" value="0" aria-valuetext="Initial garden sketch"></label>
-          <button class="yard-play" id="yard-play" data-film-play type="button">Play 20 sec <span aria-hidden="true">▶</span></button>
+          <button class="yard-play" id="yard-play" data-film-play type="button">Play</button>
         </div>
       </div>
     </section>
-    <section class="collection gallery" id="gardens" aria-labelledby="gardens-title">
-      <h2 class="sr-only" id="gardens-title">Garden tours</h2>
-      <article class="gallery-film" id="terrace-garden-tour-film" data-scroll-film data-auto-film="gardens" aria-labelledby="terrace-garden-home-title">
-        <div class="gallery-pin" data-pin>
+    <section class="collection gallery garden-sequence" id="gardens" data-scroll-film data-garden-sequence aria-labelledby="gardens-title">
+      <h2 class="sr-only" id="gardens-title">Design previews</h2>
+      <div class="garden-sequence-pin" data-pin>
+      <article class="gallery-film has-ending-words" id="terrace-garden-tour-film" data-garden-scene data-duration="15" aria-labelledby="terrace-garden-home-title">
+        <div class="garden-scene-inner">
           <header class="gallery-heading">
-            <div><p class="card-type">Terraced garden</p><h3 id="terrace-garden-home-title">The Terrace House</h3></div>
+            <div><span class="preview-tag">Design preview</span><p class="card-type">Terraced garden</p><h3 id="terrace-garden-home-title">The Terrace House</h3></div>
             <a class="gallery-more" id="terrace-garden-card" href="#terrace-garden-build" aria-label="View more about The Terrace House">View more <span aria-hidden="true">↗</span></a>
           </header>
-          <div class="gallery-screen"><video id="terrace-garden-film" data-film-video data-src="assets/terrace-house-walk.mp4" data-defer-poster="assets/terrace-house-opening.webp" width="1280" height="720" muted playsinline preload="none" aria-label="Pull back from a cedar living room over limestone terraces, olive trees and lavender."></video></div>
-          <div class="gallery-controls">
-            <a class="scroll-cue" href="#dining-courtyard-tour-film" aria-label="Keep scrolling to the Dining Courtyard"><span class="cue-arrow" aria-hidden="true">↓</span> Keep scrolling</a>
-            <label><span class="sr-only">The Terrace House film position</span><input data-film-range type="range" min="0" max="1000" value="0" aria-valuetext="Start of film"></label>
-            <button data-film-play type="button">Play 20 sec <span aria-hidden="true">▶</span></button>
+          <div class="gallery-screen"><video id="terrace-garden-film" data-film-video data-buffered="true" data-src="assets/terrace-house-scroll-mobile-v3.mp4" data-src-desktop="assets/terrace-house-scroll-v3.mp4" poster="assets/terrace-house-poster-v3.webp" width="1920" height="1080" muted playsinline preload="none" aria-label="Pull back from a cedar living room over limestone terraces, olive trees and lavender."></video></div>
+          <div class="house-word-slot">
+            <div class="house-word-clip">
+              <div class="garden-words" id="garden-values-one">
+              <p>Stunning</p>
+              <p>transformations</p>
+              </div>
+            </div>
           </div>
         </div>
       </article>
-      <article class="gallery-film" id="dining-courtyard-tour-film" data-scroll-film data-auto-film="gardens" aria-labelledby="dining-courtyard-home-title">
-        <div class="gallery-pin" data-pin>
+      <article class="gallery-film has-ending-words" id="dining-courtyard-tour-film" data-garden-scene data-duration="15" aria-labelledby="dining-courtyard-home-title">
+        <div class="garden-scene-inner">
           <header class="gallery-heading">
-            <div><p class="card-type">Outdoor dining</p><h3 id="dining-courtyard-home-title">The Dining Courtyard</h3></div>
+            <div><span class="preview-tag">Design preview</span><p class="card-type">Outdoor dining</p><h3 id="dining-courtyard-home-title">The Dining Courtyard</h3></div>
             <a class="gallery-more" id="dining-courtyard-card" href="#dining-courtyard-build" aria-label="View more about The Dining Courtyard">View more <span aria-hidden="true">↗</span></a>
           </header>
-          <div class="gallery-screen"><video id="dining-courtyard-film" data-film-video data-src="assets/dining-courtyard-walk.mp4" data-defer-poster="assets/dining-doorway.webp" width="1112" height="834" muted playsinline preload="none" aria-label="Move from the dining room past the pergola and olive tree to the curved stone bench."></video></div>
-          <div class="gallery-controls">
-            <a class="scroll-cue" href="#forest-house-tour-film" aria-label="Keep scrolling to the Forest House"><span class="cue-arrow" aria-hidden="true">↓</span> Keep scrolling</a>
-            <label><span class="sr-only">The Dining Courtyard film position</span><input data-film-range type="range" min="0" max="1000" value="0" aria-valuetext="Start of film"></label>
-            <button data-film-play type="button">Play 20 sec <span aria-hidden="true">▶</span></button>
+          <div class="gallery-screen"><video id="dining-courtyard-film" data-film-video data-buffered="true" data-src="assets/dining-courtyard-scroll-mobile-v3.mp4" data-src-desktop="assets/dining-courtyard-scroll-v3.mp4" poster="assets/dining-courtyard-poster-v3.webp" width="1920" height="1080" muted playsinline preload="none" aria-label="Travel from the kitchen into the dining courtyard, past the timber pergola and Mediterranean planting."></video></div>
+          <div class="house-word-slot">
+            <div class="house-word-clip">
+              <div class="garden-words garden-words--long" id="garden-values-two">
+              <p>30 Years of</p>
+              <p>Experience</p>
+              </div>
+            </div>
           </div>
         </div>
       </article>
-      <article class="gallery-film" id="forest-house-tour-film" data-scroll-film data-auto-film="gardens" aria-labelledby="forest-house-home-title">
-        <div class="gallery-pin" data-pin>
+      <article class="gallery-film has-ending-words" id="forest-house-tour-film" data-garden-scene data-duration="15" aria-labelledby="forest-house-home-title">
+        <div class="garden-scene-inner">
           <header class="gallery-heading">
-            <div><p class="card-type">Woodland &amp; water</p><h3 id="forest-house-home-title">The Forest House</h3></div>
+            <div><span class="preview-tag">Design preview</span><p class="card-type">Woodland &amp; water</p><h3 id="forest-house-home-title">The Forest House</h3></div>
             <a class="gallery-more" id="forest-house-card" href="#forest-house-build" aria-label="View more about The Forest House">View more <span aria-hidden="true">↗</span></a>
           </header>
-          <div class="gallery-screen"><video id="forest-house-film" data-film-video data-src="assets/forest-house-walk.mp4" data-defer-poster="assets/forest-doorway.webp" width="1280" height="720" muted playsinline preload="none" aria-label="Rise from the cedar house over a woodland lawn and reflecting pond."></video></div>
-          <div class="gallery-controls">
-            <a class="scroll-cue" href="#values-film" aria-label="Keep scrolling to our values"><span class="cue-arrow" aria-hidden="true">↓</span> Keep scrolling</a>
-            <label><span class="sr-only">The Forest House film position</span><input data-film-range type="range" min="0" max="1000" value="0" aria-valuetext="Start of film"></label>
-            <button data-film-play type="button">Play 20 sec <span aria-hidden="true">▶</span></button>
+          <div class="gallery-screen"><video id="forest-house-film" data-film-video data-buffered="true" data-src="assets/forest-house-scroll-mobile-v3.mp4" data-src-desktop="assets/forest-house-scroll-v3.mp4" poster="assets/forest-house-poster-v3.webp" width="1920" height="1080" muted playsinline preload="none" aria-label="Travel from inside the cedar house through the woodland garden and reflecting pond."></video></div>
+          <div class="house-word-slot">
+            <div class="house-word-clip">
+              <div class="garden-words" id="garden-values-three">
+                <p>Innovative &amp;</p>
+                <p>durable designs</p>
+              </div>
+            </div>
           </div>
         </div>
       </article>
-    </section>
-    <section class="gallery-film" id="values-film" data-scroll-film data-auto-film="gardens" aria-labelledby="values-title">
-      <div class="gallery-pin" data-pin>
-        <h2 class="sr-only" id="values-title">The values of Century Landscapes</h2>
-        <div class="gallery-screen"><video id="values-logo-film" data-film-video data-src="assets/values-and-logo.mp4" data-defer-poster="assets/values-opening.webp" width="1280" height="720" muted playsinline preload="none" aria-label="Meticulous, dependable, knowledgeable and collaborative, followed by the complete Century Landscapes logo."></video></div>
-        <div class="gallery-controls">
-          <a class="scroll-cue" href="#services"><span class="cue-arrow" aria-hidden="true">↓</span> Explore services</a>
-          <label><span class="sr-only">Values and logo animation position</span><input data-film-range type="range" min="0" max="1000" value="0" aria-valuetext="Start of film"></label>
-          <button data-film-play type="button">Play 20 sec <span aria-hidden="true">▶</span></button>
+        <div class="sequence-controls">
+          <span class="sequence-label" data-sequence-label>1 / 3 · The Terrace House</span>
+          <div class="sequence-track">
+            <button type="button" data-sequence-play>Play</button>
+            <label><span class="sr-only">All three garden films and transitions</span><input type="range" data-sequence-range min="0" max="1000" value="0" aria-valuetext="Start of the Terrace House"></label>
+            <a class="scroll-cue" href="#services" aria-label="Continue to our services">↓ Continue</a>
+          </div>
+          <p class="sequence-status" role="status"></p>
         </div>
       </div>
     </section>
     <section class="services" id="services" aria-labelledby="services-title"><div class="bounds service-grid">
-      <div class="services-heading"><p class="eyebrow light"><span class="rule"></span> What we do</p><h2 id="services-title">From the<br>ground <em>up.</em></h2><p>Every outdoor space has a living side and a built side. Good design brings the two together.</p></div>
+      <div class="services-heading">
+        <video class="section-emblem" aria-hidden="true" tabindex="-1" width="256" height="256" muted playsinline disablepictureinpicture preload="none" poster="assets/go-panorama-emblem-still.webp" data-src="assets/go-panorama-emblem-reveal.mp4"></video>
+        <p class="eyebrow light"><span class="rule"></span> What we do</p><h2 id="services-title">30 Years <br><em>of Experience</em></h2><p>We’re experts in backyard design, from a simple lawn and patio to a complex yard where terraces, garden paths, and an outdoor kitchen work together.</p></div>
       <div class="service-list">
-        <details open><summary>Landscape design <span class="plus" aria-hidden="true"></span></summary><p>Plan where the shade falls, how people move through the garden, and what you want to see from inside. Those choices guide the layout and planting palette.</p></details>
-        <details><summary>Landscape construction <span class="plus" aria-hidden="true"></span></summary><p>Stone steps, walls, paths and terraces give a garden its shape. Materials, changes in level and drainage need to work together from the start.</p></details>
-        <details><summary>Outdoor living <span class="plus" aria-hidden="true"></span></summary><p>Make room for the things you already love doing. A shaded table near the kitchen, a reading bench or an evening gathering spot can anchor the whole plan.</p></details>
+        <details open>
+          <summary>Landscape design <span class="plus" aria-hidden="true"></span></summary>
+          <div class="service-detail">
+            <p>A successful garden starts with how you want to live in it. We shape the plan around your routines, the sunlight, the slope and the features worth keeping, so your outdoor space feels connected to your home.</p>
+            <ul>
+              <li><strong>Layout and flow.</strong> Define paths, gathering spaces and views from inside. Make everyday movement feel easy, with room for privacy, play and relaxation.</li>
+              <li><strong>Planting and materials.</strong> Bring together plants suited to the site, complementary stone and timber, and a level of upkeep that works for you.</li>
+              <li><strong>A clear picture before the build.</strong> Use plans, renders and visual previews to explore the design, refine priorities and agree on the scope before construction begins.</li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary>Landscape construction <span class="plus" aria-hidden="true"></span></summary>
+          <div class="service-detail">
+            <p>A lasting landscape depends on the work beneath the surface as much as the finished details. We bring the design together through careful preparation, sound construction and planting that has room to establish.</p>
+            <ul>
+              <li><strong>Groundwork that supports the garden.</strong> Plan levels, drainage and base preparation together so paths, terraces and planting areas work as one.</li>
+              <li><strong>Stonework and structure.</strong> Build steps, retaining edges, paths and patios with attention to material transitions, comfortable proportions and a consistent finish.</li>
+              <li><strong>Planting and long-term care.</strong> Prepare the soil, coordinate irrigation and place plants for their mature size. Finish with a maintenance plan for watering, seasonal pruning and ongoing care.</li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary>Outdoor living <span class="plus" aria-hidden="true"></span></summary>
+          <div class="service-detail">
+            <p>Your garden should be a place you use, not just a view through the window. We create outdoor rooms for meals, conversation and quiet moments, with the right balance of shelter, openness and connection to the house.</p>
+            <ul>
+              <li><strong>Places to gather.</strong> Shape dining terraces and seating areas around the number of people you host, the furniture you need and easy access to the kitchen.</li>
+              <li><strong>Comfort through the day.</strong> Consider pergolas, tree shade, privacy planting and lighting so the space feels comfortable from a morning coffee to an evening outdoors.</li>
+              <li><strong>A well-built backyard should serve your unique lifestyle.</strong> We are experts at hardscaping, softscaping, patios, access paths, fire pits, sitting areas, outdoor kitchens, and so much more.</li>
+            </ul>
+          </div>
+        </details>
         <a class="scroll-cue section-cue" href="#approach"><span class="cue-arrow" aria-hidden="true">↓</span> Our approach</a>
       </div>
     </div></section>
-    <section class="approach bounds section-space" id="approach" aria-labelledby="approach-title">
-      <div class="approach-photo"><img data-defer-src="assets/courtyard.webp" loading="lazy" alt="Slatted timber casts patterned shade across a garden courtyard"></div>
-      <div class="approach-copy"><p class="eyebrow"><span class="rule"></span> Our approach</p><h2 id="approach-title">How a garden<br><em>takes shape.</em></h2>
-      <ol class="process">
-        <li><div><h3>Walk the site</h3><p>Start with the slope, the sun, the trees worth keeping and the way you use your yard.</p></div></li>
-        <li><div><h3>Draw the plan</h3><p>Work out the paths, planting and materials, then review the scope before the build.</p></div></li>
-        <li><div><h3>Build and plant</h3><p>Set the levels and stonework first. Bring in soil, irrigation and planting as each area is ready.</p></div></li>
-        <li><div><h3>Walk it together</h3><p>Review the finished space and talk through watering and care as the garden settles in.</p></div></li>
-      </ol>
-      <a class="scroll-cue section-cue" href="#your-landscape"><span class="cue-arrow" aria-hidden="true">↓</span> Your project</a></div>
+    <section class="service-cards" id="what-we-build" aria-labelledby="what-we-build-title">
+      <div class="gp-section">
+        <div class="gp-head">
+          <h2 id="what-we-build-title">What we <em>build.</em></h2>
+          <p>Most projects mix a few of these. Tell us which ones you&rsquo;re thinking about and we&rsquo;ll price them together.</p>
+        </div>
+        <ul class="service-card-grid">
+          <li><a href="before-and-after.html#inspiration-patios-and-outdoor-living"><h3>Patios &amp; outdoor living</h3><p>Concrete, paver and stone patios, pergolas, fire features and outdoor kitchens.</p><span class="more">See examples →</span></a></li>
+          <li><a href="before-and-after.html#inspiration-stone-work"><h3>Paths, steps &amp; retaining walls</h3><p>Paver walkways, stone steps and walls that hold a slope and make it usable.</p><span class="more">See examples →</span></a></li>
+          <li><a href="before-and-after.html#inspiration-driveways-and-curb-appeal"><h3>Driveways &amp; curb appeal</h3><p>Paver driveways, entry steps and front yards that make the approach feel finished.</p><span class="more">See examples →</span></a></li>
+          <li><a href="before-and-after.html#inspiration-grass-and-turf"><h3>Lawn &amp; synthetic turf</h3><p>Sod, synthetic turf and lawn-to-garden conversions that use less water.</p><span class="more">See examples →</span></a></li>
+          <li><a href="before-and-after.html#inspiration-plants-and-garden-beds"><h3>Planting &amp; garden beds</h3><p>Soil prep, trees, shrubs and drought-tolerant beds chosen for your sun and slope.</p><span class="more">See examples →</span></a></li>
+          <li><a href="contact.html"><h3>Irrigation, lighting &amp; care</h3><p>Drip and sprinkler systems, controllers, landscape lighting and ongoing maintenance.</p><span class="more">Ask about it →</span></a></li>
+        </ul>
+      </div>
     </section>
-    <section class="project-band" id="your-landscape"><img data-defer-src="assets/meadow.webp" loading="lazy" alt=""><div class="bounds"><p class="eyebrow light"><span class="rule"></span> Your landscape</p><h2>What would you love<br>to do <em>outside?</em></h2><button class="pill ivory start-project">Start a project <span aria-hidden="true">↗</span></button><a class="scroll-cue project-cue" href="#questions"><span class="cue-arrow" aria-hidden="true">↓</span> Common questions</a></div></section>
-    <section class="faq bounds section-space" id="questions"><h2>Common questions</h2><div>
-      <details><summary>What should I bring to a first conversation?<span class="plus" aria-hidden="true"></span></summary><p>A few photos, rough measurements and a short wish list are a good start. Include anything you want to keep, such as a mature tree or a favorite view.</p></details>
-      <details><summary>Can the garden be built in stages?<span class="plus" aria-hidden="true"></span></summary><p>A whole-site plan can account for future phases. Think about access, drainage and irrigation early so the first phase leaves room for the next.</p></details>
-      <details><summary>What affects the project budget?<span class="plus" aria-hidden="true"></span></summary><p>Site access, changes in grade, the size of paved areas and material choices all shape the estimate. Add your priorities and a comfortable budget to your brief.</p></details>
+    <section class="approach bounds section-space" id="approach" aria-labelledby="approach-title">
+      <div class="approach-film-track">
+        <div class="approach-photo approach-film" data-formation>
+          <img src="assets/approach-timelapse-poster-v2.webp" width="720" height="1280" loading="lazy" alt="" aria-hidden="true">
+          <video id="approach-timelapse" data-buffered="true" data-src="assets/approach-timelapse-mobile-v2.mp4" data-src-desktop="assets/approach-timelapse-v2.mp4" width="720" height="1280" muted playsinline preload="none" poster="assets/approach-timelapse-poster-v2.webp" aria-label="A backyard becomes a timber deck and pergola in a construction timelapse."></video>
+          <span class="approach-film-hint" id="approach-film-hint">Scroll to build</span>
+          <div class="approach-film-controls">
+            <button type="button" id="approach-film-play" aria-controls="approach-timelapse" aria-label="Play construction timelapse">Play</button>
+            <input id="approach-film-range" type="range" min="0" max="1000" value="0" step="1" aria-label="Construction timelapse progress">
+            <span id="approach-film-time" aria-hidden="true">0:00</span>
+          </div>
+        </div>
+      </div>
+      <div class="approach-copy">
+        <div class="approach-heading" data-formation><p class="eyebrow"><span class="rule"></span> Our approach</p><h2 id="approach-title">How a garden <br><em>takes shape.</em></h2></div>
+        <ol class="process process-tools" aria-label="Our landscape design and build process">
+          <li data-formation><details class="process-step" name="landscape-process" open>
+            <summary><span class="process-label"><span class="process-kind">Measure &amp; understand</span><span class="process-title">Walk the site</span></span><svg class="process-tool" viewBox="0 0 220 130" aria-hidden="true"><use href="assets/approach-tools.svg#measure"></use></svg><span class="process-toggle" aria-hidden="true"></span></summary>
+            <p>Start with the slope, the sun, the trees worth keeping and the way you use your yard.</p>
+          </details></li>
+          <li data-formation><details class="process-step" name="landscape-process">
+            <summary><span class="process-label"><span class="process-kind">Sketch &amp; refine</span><span class="process-title">Draw the plan</span></span><svg class="process-tool" viewBox="0 0 220 130" aria-hidden="true"><use href="assets/approach-tools.svg#plan"></use></svg><span class="process-toggle" aria-hidden="true"></span></summary>
+            <p>Work out the paths, planting and materials, then review the scope before the build.</p>
+          </details></li>
+          <li data-formation><details class="process-step" name="landscape-process">
+            <summary><span class="process-label"><span class="process-kind">Stone, soil &amp; greenery</span><span class="process-title">Build and plant</span></span><svg class="process-tool" viewBox="0 0 220 130" aria-hidden="true"><use href="assets/approach-tools.svg#build"></use></svg><span class="process-toggle" aria-hidden="true"></span></summary>
+            <p>Set the levels and stonework first. Bring in soil, irrigation and planting as each area is ready.</p>
+          </details></li>
+          <li data-formation><details class="process-step" name="landscape-process">
+            <summary><span class="process-label"><span class="process-kind">Maintain &amp; care</span><span class="process-title">Create a maintenance plan</span></span><svg class="process-tool" viewBox="0 0 220 130" aria-hidden="true"><use href="assets/approach-tools.svg#care"></use></svg><span class="process-toggle" aria-hidden="true"></span></summary>
+            <p>Plan watering, seasonal pruning and ongoing care to keep your garden healthy as it grows.</p>
+          </details></li>
+        </ol>
+        <a class="scroll-cue section-cue approach-project" href="#your-landscape" data-formation>Your project</a>
+      </div>
+    </section>
+    <section class="project-band project-book" id="your-landscape" aria-labelledby="project-book-title">
+      <div class="project-book-mobile-copy bounds">
+        <p class="eyebrow"><span class="rule"></span> Imagine the transformation</p>
+        <h2>A new chapter for <em>your garden.</em></h2>
+        <p class="project-book-intro">Before above. After below.</p>
+      </div>
+      <div class="project-book-track"><div class="project-book-pin"><div class="bounds project-book-layout">
+        <div class="project-book-copy">
+          <p class="eyebrow"><span class="rule"></span> Imagine the transformation</p>
+          <h2 id="project-book-title">A new chapter for <em>your garden.</em></h2>
+          <p class="project-book-intro"><span class="book-intro-desktop">Before on the left. Possibility on the right.</span><span class="book-intro-mobile">Before above. After below.</span></p>
+        </div>
+        <figure class="project-book-film">
+          <div class="project-book-object" id="project-book-object" role="group" aria-label="Before and after landscape design concepts">
+            <div class="book-pages"><div class="book-page book-page-before " data-book-page="0-before" data-book-kind="Front yard"><div class="book-page-heading"><span>Before</span><span>Front yard</span></div><div class="book-render book-render-before"><img src="assets/book-render-front-entry-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="Before concept render: a welcoming front yard."></div><div class="book-page-footer"><h3>A welcoming front yard</h3><p>Existing landscape concept</p></div></div>
+<div class="book-page book-page-after " data-book-page="0-after" data-book-kind="Front yard"><div class="book-page-heading"><span>After</span><span>Front yard</span></div><div class="book-render book-render-after"><img src="assets/book-render-front-entry-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="After concept render: a welcoming front yard."></div><div class="book-page-footer"><h3>A welcoming front yard</h3><p>Proposed landscape design</p></div></div>
+<div class="book-page book-page-before " data-book-page="1-before" data-book-kind="Backyard"><div class="book-page-heading"><span>Before</span><span>Backyard</span></div><div class="book-render book-render-before"><img src="assets/book-render-backyard-dining-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="Before concept render: a garden for gathering."></div><div class="book-page-footer"><h3>A garden for gathering</h3><p>Existing landscape concept</p></div></div>
+<div class="book-page book-page-after " data-book-page="1-after" data-book-kind="Backyard"><div class="book-page-heading"><span>After</span><span>Backyard</span></div><div class="book-render book-render-after"><img src="assets/book-render-backyard-dining-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="After concept render: a garden for gathering."></div><div class="book-page-footer"><h3>A garden for gathering</h3><p>Proposed landscape design</p></div></div>
+<div class="book-page book-page-before " data-book-page="2-before" data-book-kind="Front yard"><div class="book-page-heading"><span>Before</span><span>Front yard</span></div><div class="book-render book-render-before"><img src="assets/book-render-front-drought-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="Before concept render: a water-wise welcome."></div><div class="book-page-footer"><h3>A water-wise welcome</h3><p>Existing landscape concept</p></div></div>
+<div class="book-page book-page-after " data-book-page="2-after" data-book-kind="Front yard"><div class="book-page-heading"><span>After</span><span>Front yard</span></div><div class="book-render book-render-after"><img src="assets/book-render-front-drought-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="After concept render: a water-wise welcome."></div><div class="book-page-footer"><h3>A water-wise welcome</h3><p>Proposed landscape design</p></div></div>
+<div class="book-page book-page-before " data-book-page="3-before" data-book-kind="Backyard"><div class="book-page-heading"><span>Before</span><span>Backyard</span></div><div class="book-render book-render-before"><img src="assets/book-render-backyard-retreat-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="Before concept render: a quieter kind of outside."></div><div class="book-page-footer"><h3>A quieter kind of outside</h3><p>Existing landscape concept</p></div></div>
+<div class="book-page book-page-after " data-book-page="3-after" data-book-kind="Backyard"><div class="book-page-heading"><span>After</span><span>Backyard</span></div><div class="book-render book-render-after"><img src="assets/book-render-backyard-retreat-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="After concept render: a quieter kind of outside."></div><div class="book-page-footer"><h3>A quieter kind of outside</h3><p>Proposed landscape design</p></div></div>
+<div class="book-page book-page-before " data-book-page="4-before" data-book-kind="Front yard"><div class="book-page-heading"><span>Before</span><span>Front yard</span></div><div class="book-render book-render-before"><img src="assets/book-render-terrace-return-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="Before concept render: the terrace house."></div><div class="book-page-footer"><h3>The Terrace House</h3><p>Existing landscape concept</p></div></div>
+<div class="book-page book-page-after " data-book-page="4-after" data-book-kind="Front yard"><div class="book-page-heading"><span>After</span><span>Front yard</span></div><div class="book-render book-render-after"><img src="assets/book-render-terrace-return-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="After concept render: the terrace house."></div><div class="book-page-footer"><h3>The Terrace House</h3><p>Proposed landscape design</p></div></div>
+<div class="book-page book-page-before " data-book-page="5-before" data-book-kind="Backyard"><div class="book-page-heading"><span>Before</span><span>Backyard</span></div><div class="book-render book-render-before"><img src="assets/book-render-dining-return-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="Before concept render: the dining courtyard."></div><div class="book-page-footer"><h3>The Dining Courtyard</h3><p>Existing landscape concept</p></div></div>
+<div class="book-page book-page-after " data-book-page="5-after" data-book-kind="Backyard"><div class="book-page-heading"><span>After</span><span>Backyard</span></div><div class="book-render book-render-after"><img src="assets/book-render-dining-return-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="After concept render: the dining courtyard."></div><div class="book-page-footer"><h3>The Dining Courtyard</h3><p>Proposed landscape design</p></div></div>
+<div class="book-page book-page-before " data-book-page="6-before" data-book-kind="Front yard"><div class="book-page-heading"><span>Before</span><span>Front yard</span></div><div class="book-render book-render-before"><img src="assets/book-render-front-cottage-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="Before concept render: a softer arrival."></div><div class="book-page-footer"><h3>A softer arrival</h3><p>Existing landscape concept</p></div></div>
+<div class="book-page book-page-after " data-book-page="6-after" data-book-kind="Front yard"><div class="book-page-heading"><span>After</span><span>Front yard</span></div><div class="book-render book-render-after"><img src="assets/book-render-front-cottage-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="After concept render: a softer arrival."></div><div class="book-page-footer"><h3>A softer arrival</h3><p>Proposed landscape design</p></div></div>
+<div class="book-page book-page-before " data-book-page="7-before" data-book-kind="Backyard"><div class="book-page-heading"><span>Before</span><span>Backyard</span></div><div class="book-render book-render-before book-render-single"><img src="assets/book-forest-before-matched-v3.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Before landscape concept: the same cedar Forest House and viewpoint as the animation, with an unimproved yard."></div><div class="book-page-footer"><h3>The Forest House</h3><p>Existing landscape concept</p></div></div>
+<div class="book-page book-page-after " data-book-page="7-after" data-book-kind="Backyard"><div class="book-page-heading"><span>After</span><span>Backyard</span></div><div class="book-render book-render-after book-render-single"><img src="assets/forest-house-view-6-v4.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Forest House animation still: the completed curved stone-edged pond, timber bridge and woodland garden."></div><div class="book-page-footer"><h3>The Forest House</h3><p>Proposed landscape design</p></div></div></div>
+            <div class="book-turn" data-book-turn="0" aria-hidden="true"><div class="book-face book-face-front"><div class="book-page book-page-after " data-book-page="0-after" data-book-kind="Front yard"><div class="book-page-heading"><span>After</span><span>Front yard</span></div><div class="book-render book-render-after"><img src="assets/book-render-front-entry-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="After concept render: a welcoming front yard."></div><div class="book-page-footer"><h3>A welcoming front yard</h3><p>Proposed landscape design</p></div></div></div><div class="book-face book-face-back"><div class="book-page book-page-before " data-book-page="1-before" data-book-kind="Backyard"><div class="book-page-heading"><span>Before</span><span>Backyard</span></div><div class="book-render book-render-before"><img src="assets/book-render-backyard-dining-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="Before concept render: a garden for gathering."></div><div class="book-page-footer"><h3>A garden for gathering</h3><p>Existing landscape concept</p></div></div></div></div>
+<div class="book-turn" data-book-turn="1" aria-hidden="true"><div class="book-face book-face-front"><div class="book-page book-page-after " data-book-page="1-after" data-book-kind="Backyard"><div class="book-page-heading"><span>After</span><span>Backyard</span></div><div class="book-render book-render-after"><img src="assets/book-render-backyard-dining-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="After concept render: a garden for gathering."></div><div class="book-page-footer"><h3>A garden for gathering</h3><p>Proposed landscape design</p></div></div></div><div class="book-face book-face-back"><div class="book-page book-page-before " data-book-page="2-before" data-book-kind="Front yard"><div class="book-page-heading"><span>Before</span><span>Front yard</span></div><div class="book-render book-render-before"><img src="assets/book-render-front-drought-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="Before concept render: a water-wise welcome."></div><div class="book-page-footer"><h3>A water-wise welcome</h3><p>Existing landscape concept</p></div></div></div></div>
+<div class="book-turn" data-book-turn="2" aria-hidden="true"><div class="book-face book-face-front"><div class="book-page book-page-after " data-book-page="2-after" data-book-kind="Front yard"><div class="book-page-heading"><span>After</span><span>Front yard</span></div><div class="book-render book-render-after"><img src="assets/book-render-front-drought-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="After concept render: a water-wise welcome."></div><div class="book-page-footer"><h3>A water-wise welcome</h3><p>Proposed landscape design</p></div></div></div><div class="book-face book-face-back"><div class="book-page book-page-before " data-book-page="3-before" data-book-kind="Backyard"><div class="book-page-heading"><span>Before</span><span>Backyard</span></div><div class="book-render book-render-before"><img src="assets/book-render-backyard-retreat-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="Before concept render: a quieter kind of outside."></div><div class="book-page-footer"><h3>A quieter kind of outside</h3><p>Existing landscape concept</p></div></div></div></div>
+<div class="book-turn" data-book-turn="3" aria-hidden="true"><div class="book-face book-face-front"><div class="book-page book-page-after " data-book-page="3-after" data-book-kind="Backyard"><div class="book-page-heading"><span>After</span><span>Backyard</span></div><div class="book-render book-render-after"><img src="assets/book-render-backyard-retreat-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="After concept render: a quieter kind of outside."></div><div class="book-page-footer"><h3>A quieter kind of outside</h3><p>Proposed landscape design</p></div></div></div><div class="book-face book-face-back"><div class="book-page book-page-before " data-book-page="4-before" data-book-kind="Front yard"><div class="book-page-heading"><span>Before</span><span>Front yard</span></div><div class="book-render book-render-before"><img src="assets/book-render-terrace-return-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="Before concept render: the terrace house."></div><div class="book-page-footer"><h3>The Terrace House</h3><p>Existing landscape concept</p></div></div></div></div>
+<div class="book-turn" data-book-turn="4" aria-hidden="true"><div class="book-face book-face-front"><div class="book-page book-page-after " data-book-page="4-after" data-book-kind="Front yard"><div class="book-page-heading"><span>After</span><span>Front yard</span></div><div class="book-render book-render-after"><img src="assets/book-render-terrace-return-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="After concept render: the terrace house."></div><div class="book-page-footer"><h3>The Terrace House</h3><p>Proposed landscape design</p></div></div></div><div class="book-face book-face-back"><div class="book-page book-page-before " data-book-page="5-before" data-book-kind="Backyard"><div class="book-page-heading"><span>Before</span><span>Backyard</span></div><div class="book-render book-render-before"><img src="assets/book-render-dining-return-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="Before concept render: the dining courtyard."></div><div class="book-page-footer"><h3>The Dining Courtyard</h3><p>Existing landscape concept</p></div></div></div></div>
+<div class="book-turn" data-book-turn="5" aria-hidden="true"><div class="book-face book-face-front"><div class="book-page book-page-after " data-book-page="5-after" data-book-kind="Backyard"><div class="book-page-heading"><span>After</span><span>Backyard</span></div><div class="book-render book-render-after"><img src="assets/book-render-dining-return-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="After concept render: the dining courtyard."></div><div class="book-page-footer"><h3>The Dining Courtyard</h3><p>Proposed landscape design</p></div></div></div><div class="book-face book-face-back"><div class="book-page book-page-before " data-book-page="6-before" data-book-kind="Front yard"><div class="book-page-heading"><span>Before</span><span>Front yard</span></div><div class="book-render book-render-before"><img src="assets/book-render-front-cottage-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="Before concept render: a softer arrival."></div><div class="book-page-footer"><h3>A softer arrival</h3><p>Existing landscape concept</p></div></div></div></div>
+<div class="book-turn" data-book-turn="6" aria-hidden="true"><div class="book-face book-face-front"><div class="book-page book-page-after " data-book-page="6-after" data-book-kind="Front yard"><div class="book-page-heading"><span>After</span><span>Front yard</span></div><div class="book-render book-render-after"><img src="assets/book-render-front-cottage-natural-v1.webp" width="3072" height="1024" loading="lazy" decoding="async" alt="After concept render: a softer arrival."></div><div class="book-page-footer"><h3>A softer arrival</h3><p>Proposed landscape design</p></div></div></div><div class="book-face book-face-back"><div class="book-page book-page-before " data-book-page="7-before" data-book-kind="Backyard"><div class="book-page-heading"><span>Before</span><span>Backyard</span></div><div class="book-render book-render-before book-render-single"><img src="assets/book-forest-before-matched-v3.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Before landscape concept: the same cedar Forest House and viewpoint as the animation, with an unimproved yard."></div><div class="book-page-footer"><h3>The Forest House</h3><p>Existing landscape concept</p></div></div></div></div>
+            <span class="book-spine" aria-hidden="true"></span>
+          </div>
+          <figcaption class="project-book-caption"><span id="project-book-hint">Scroll to turn the pages</span><span id="project-book-position">Front yard · 1 / 8</span></figcaption>
+          <div class="project-book-controls" hidden>
+            <button type="button" id="project-book-play" aria-controls="project-book-object" aria-label="Play landscape transformations">Play</button>
+            <input id="project-book-range" type="range" min="0" max="1000" step="1" value="0" aria-label="Landscape book progress">
+            <a href="work-details.html">View details</a>
+          </div>
+          <div class="project-book-cta"><a class="pill dark" href="contact.html">Request a Quote</a><p>Tell us what you have in mind. We’ll be in touch.</p></div>
+        </figure>
+        <noscript><p><a href="work-details.html">Explore our landscape designs</a></p></noscript>
+      </div></div></div>
+      <div class="project-book-mobile-cta project-book-cta"><a class="pill dark" href="contact.html">Request a Quote</a><p>Tell us what you have in mind. We’ll be in touch.</p></div>
+    </section>
+    <section class="testimonials" id="client-words" aria-labelledby="client-words-title">
+      <div class="gp-section">
+        <div class="gp-head">
+          <h2 id="client-words-title">What our clients <em>say.</em></h2>
+          <p>We have 15 five-star reviews on Yelp. Here are a few of the projects behind them, summarised from what clients wrote.</p>
+        </div>
+        <ul class="quote-grid">
+          <li><div class="quote-card"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>An uneven, muddy backyard became a patio for gardening and entertaining, and the crew came back for the front yard too.</p><footer><b>Matt P.</b> · Backyard patio and front-yard paths</footer></div></li>
+          <li><div class="quote-card"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>New turf, consolidated drip zones and careful work around the existing stepping stones, plus sunken pavers reset along the drive.</p><footer><b>Jen L.</b> · Turf, planting beds and drip irrigation</footer></div></li>
+          <li><div class="quote-card"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>Organized, hard-working crew that turned an asphalt area into a landscaped space with new pavers.</p><footer><b>Laurence P.</b> · Asphalt-to-landscape conversion</footer></div></li>
+        </ul>
+        <div class="testimonials-cta"><a class="pill dark" href="contact.html">Request a Quote</a><a class="gp-link" href="reviews.html">Read all reviews</a></div>
+      </div>
+    </section>
+    <section class="faq bounds section-space" id="questions">
+      <div class="faq-heading">
+        <h2>Common questions</h2>
+        <video class="section-emblem" aria-hidden="true" tabindex="-1" width="256" height="256" muted playsinline disablepictureinpicture preload="none" poster="assets/go-panorama-emblem-still.webp" data-src="assets/go-panorama-emblem-reveal.mp4"></video>
+      </div>
+      <div>
+      <details>
+        <summary>What should I bring to a first conversation?<span class="plus" aria-hidden="true"></span></summary>
+        <p>Bring images that show what you envision for your yard. If you have a landscape blueprint or a formal design plan you’d like us to render, bring that along too.</p>
+      </details>
+      <details>
+        <summary>What does a consultation look like?<span class="plus" aria-hidden="true"></span></summary>
+        <p>We provide high-resolution renders the same day. Our priority is to capture your vision, captivate your imagination, and create the landscape of your dreams. Together, we’ll set a realistic timeline for your design.</p>
+        <p>We’ll walk you through our project management workspace, where you can track progress and see what comes next. You can ask questions at any stage and stay informed and involved throughout your project.</p>
+      </details>
+      <details>
+        <summary>What affects the project budget?<span class="plus" aria-hidden="true"></span></summary>
+        <p>A larger yard usually takes more soil preparation, materials, and labor. A gravel patio typically costs less to install than one built with natural stone. Retaining walls add excavation and structural work, while an outdoor kitchen may also need plumbing and electrical work.</p>
+        <p>Tell us your budget and how you want to use your yard. We’ll help you prioritize the features you care about, compare materials, and choose a layout that fits your budget.</p>
+      </details>
     </div></section>
   </main>
   <main class="garden-tour" id="terrace-garden" hidden aria-labelledby="terrace-garden-title">
-    <section class="tour-track" data-scroll-film aria-label="The Terrace House film">
+    <section class="tour-track" data-scroll-film data-house-scroll aria-label="The Terrace House film">
       <div class="tour-pin" data-pin>
         <header class="tour-head">
-          <a class="tour-back" href="#gardens"><span aria-hidden="true">←</span> All gardens</a>
+          <div class="tour-home-links"><a class="home-button" href="/">Home</a><a class="tour-back" href="#gardens"><span aria-hidden="true">←</span> All gardens</a></div>
           <h1 id="terrace-garden-title" tabindex="-1">The Terrace House</h1>
           <a class="tour-jump" href="#terrace-garden-build">Materials &amp; build <span aria-hidden="true">↓</span></a>
         </header>
         <div class="tour-screen">
-          <video data-film-video data-copy="terrace-garden-film" width="1280" height="720" muted playsinline preload="none" aria-label="Pull back from a cedar living room over limestone terraces, olive trees and lavender."></video>
+          <video data-film-video data-copy="terrace-garden-film" width="1920" height="1080" muted playsinline preload="none" aria-label="Pull back from a cedar living room over limestone terraces, olive trees and lavender."></video>
         </div>
         <div class="tour-controls">
           <a class="scroll-cue" href="#terrace-garden-build"><span class="cue-arrow" aria-hidden="true">↓</span> Design details</a>
           <label><span class="sr-only">The Terrace House film position</span><input data-film-range type="range" min="0" max="1000" value="0" aria-valuetext="Start of film"></label>
-          <button data-film-play type="button">Play 20 sec <span aria-hidden="true">▶</span></button>
+          <button data-film-play type="button">Play</button>
         </div>
       </div>
     </section>
     <article id="terrace-garden-build" class="tour-notes bounds" aria-labelledby="terrace-garden-design">
+      <nav class="tour-detail-nav" aria-label="Garden details navigation"><a class="tour-back" href="#gardens">← All gardens</a><a class="tour-jump" href="#terrace-garden">Watch walkthrough ↑</a></nav>
       <p class="tour-project-name">The Terrace House</p>
       <h2 id="terrace-garden-design" tabindex="-1">The design</h2>
       <p class="tour-lead">A run of broad limestone steps follows the slope to the open cedar house. The stair bends at the lower landing, giving the olive tree room on one side and a deep, sunlit planting bed on the other.</p>
       <section class="design-keyframes" aria-labelledby="terrace-garden-keyframes">
         <h3 id="terrace-garden-keyframes">Terrace House keyframes</h3>
         <div class="keyframe-grid">
-          <figure><img data-defer-src="assets/terrace-frame-01-00s-fireplace.webp" width="672" height="378" loading="lazy" decoding="async" alt="A lit fireplace and pale hearth between a timber post and a table."><figcaption><strong>The hearth</strong> <small class="frame-time">0:00</small><p>The long stone hearth establishes the sightline back into the house from the upper landing.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/terrace-frame-02-03s-living-room.webp" width="672" height="378" loading="lazy" decoding="async" alt="A cream sofa and timber dining table sit under an exposed cedar ceiling."><figcaption><strong>The living room</strong> <small class="frame-time">0:03</small><p>The oak floor and exposed beams run toward the garden doors, with dining and seating on either side.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/terrace-frame-03-05s-threshold.webp" width="672" height="378" loading="lazy" decoding="async" alt="Open dark-framed doors viewed from the stone landing."><figcaption><strong>The upper landing</strong> <small class="frame-time">0:05</small><p>Pale limestone begins at the open doors, marking the change from the timber floor to the garden.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/terrace-frame-04-08s-limestone-steps.webp" width="672" height="378" loading="lazy" decoding="async" alt="Purple flowers and silver foliage flank a flight of pale steps."><figcaption><strong>The first flight</strong> <small class="frame-time">0:08</small><p>Broad limestone treads descend between low stone walls planted with lavender and sage.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/terrace-frame-05-11s-lower-landing.webp" width="672" height="378" loading="lazy" decoding="async" alt="A bending stair climbs toward the cedar house between mature trees."><figcaption><strong>The lower bend</strong> <small class="frame-time">0:11</small><p>The change in stair direction leaves a deep planting pocket at the inside of the turn.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/terrace-frame-06-15s-raised-garden-view.webp" width="672" height="378" loading="lazy" decoding="async" alt="The roof and two curved garden levels seen between the oak and olive."><figcaption><strong>The planted terraces</strong> <small class="frame-time">0:15</small><p>From above, the curved retaining walls show how the planting beds step down the slope.</p></figcaption></figure>
+          <figure><img src="assets/901291549f34.webp" width="672" height="378" loading="lazy" decoding="async" alt="A lit fireplace and pale hearth between a timber post and a table."><figcaption><strong>The hearth</strong> <small class="frame-time">0:00</small><p>The long stone hearth establishes the sightline back into the house from the upper landing.</p></figcaption></figure>
+          <figure><img src="assets/77e2395eaa21.webp" width="672" height="378" loading="lazy" decoding="async" alt="A cream sofa and timber dining table sit under an exposed cedar ceiling."><figcaption><strong>The living room</strong> <small class="frame-time">0:03</small><p>The oak floor and exposed beams run toward the garden doors, with dining and seating on either side.</p></figcaption></figure>
+          <figure><img src="assets/af595c8ab7f4.webp" width="672" height="378" loading="lazy" decoding="async" alt="Open dark-framed doors viewed from the stone landing."><figcaption><strong>The upper landing</strong> <small class="frame-time">0:05</small><p>Pale limestone begins at the open doors, marking the change from the timber floor to the garden.</p></figcaption></figure>
+          <figure><img src="assets/24a43fb2267c.webp" width="672" height="378" loading="lazy" decoding="async" alt="Purple flowers and silver foliage flank a flight of pale steps."><figcaption><strong>The first flight</strong> <small class="frame-time">0:08</small><p>Broad limestone treads descend between low stone walls planted with lavender and sage.</p></figcaption></figure>
+          <figure><img src="assets/96993b1f3741.webp" width="672" height="378" loading="lazy" decoding="async" alt="A bending stair climbs toward the cedar house between mature trees."><figcaption><strong>The lower bend</strong> <small class="frame-time">0:11</small><p>The change in stair direction leaves a deep planting pocket at the inside of the turn.</p></figcaption></figure>
+          <figure><img src="assets/17b0fa9b4b95.webp" width="672" height="378" loading="lazy" decoding="async" alt="The roof and two curved garden levels seen between the oak and olive."><figcaption><strong>The planted terraces</strong> <small class="frame-time">0:15</small><p>From above, the curved retaining walls show how the planting beds step down the slope.</p></figcaption></figure>
         </div>
       </section>
       <div class="tour-columns">
@@ -189,53 +1226,41 @@
           <li>Prepare the beds and irrigation before planting. Repeat lavender and sage along the stair and give the grasses room to spill toward the walls.</li>
         </ol></section>
       </div>
-      <details class="terrace-prompt">
-        <summary>Read the DaVinci animation prompt <span class="plus" aria-hidden="true"></span></summary>
-        <div class="terrace-prompt-body">
-          <p>Create one continuous, photorealistic 15-second reverse flyout of the Terrace House. Output 16:9 at 24 fps. Read the supplied six-frame storyboard from left to right across each row. Use the six images as camera-position anchors at 0, 3, 5, 8, 11 and 15 seconds. Start six metres inside the cedar house with the open doors behind the camera. Aim at the fireplace as the camera backs through the doorway. Once outside, keep the open doorway in view.</p>
-          <p><strong>0–3 seconds | Fireplace to living room</strong><br>Open tight on the lit fireplace and long pale stone hearth. A timber post fills the near left edge, a vase of olive branches sits to the left of the fire, and the corner of a timber table enters from the right. Dolly backward at eye level. The post slides past as the cream sofa appears on the left and the dining chairs and pendant lights appear on the right. Afternoon light crosses the oak floor beneath an exposed cedar ceiling.</p>
-          <p><strong>3–5 seconds | Through the doorway</strong><br>Continue backward through the already-open glass doors. The dark jambs enter from both sides and frame the distant fireplace. Cross the threshold in one smooth move. The interior oak floor recedes and the pale limestone upper landing enters the foreground. Hold the fireplace in view as in frame three.</p>
-          <p><strong>5–8 seconds | Upper landing to limestone steps</strong><br>Back across the landing and out above the first flight, looking uphill at the open doorway. Bring the fronts of the broad limestone treads into view from below. Low rough-faced stone walls border the steps. Purple lavender, silver sage and feathery golden grasses rise on both sides.</p>
-          <p><strong>8–11 seconds | The lower bend</strong><br>Follow the bend of the staircase backward toward the lower landing. Drift just enough sideways to match frame five: the stair climbs through the left half of the image and the house sits upper right. A broad oak canopy frames the left edge and a mature silver olive frames the right. Nearby grass heads cross the lens faster than the cedar façade moves in the distance.</p>
-          <p><strong>11–15 seconds | The elevated terrace reveal</strong><br>Continue retreating and rise into an oblique view. Tilt gently downward until the cedar roof and single chimney, open doorway, upper landing, curved limestone stairs and two planted terrace levels read together. Match frame six by 13.5 seconds, ease to a complete stop and hold that composition through the final frame.</p>
-          <p>Use a fixed 28 mm lens, consistent warm late-afternoon side light and a slight breeze in the grasses. Preserve the exact locations of the fireplace, doorway, staircase, stone walls, oak and olive. Render a single full-screen view throughout. Exclude cuts, digital zooms, captions, logos, watermarks, panel borders and end cards.</p>
-          <a href="assets/terrace-house-davinci-prompt.txt" download="Terrace-House-DaVinci-Prompt.txt">Download prompt (.txt)</a>
-        </div>
-      </details>
       <button class="pill dark tour-brief" type="button" data-direction="The Terrace House">Use this in my brief <span aria-hidden="true">↗</span></button>
     </article>
   </main>
   <main class="garden-tour" id="dining-courtyard" hidden aria-labelledby="dining-courtyard-title">
-    <section class="tour-track" data-scroll-film aria-label="The Dining Courtyard film">
+    <section class="tour-track" data-scroll-film data-house-scroll aria-label="The Dining Courtyard film">
       <div class="tour-pin" data-pin>
         <header class="tour-head">
-          <a class="tour-back" href="#gardens"><span aria-hidden="true">←</span> All gardens</a>
+          <div class="tour-home-links"><a class="home-button" href="/">Home</a><a class="tour-back" href="#gardens"><span aria-hidden="true">←</span> All gardens</a></div>
           <h1 id="dining-courtyard-title" tabindex="-1">The Dining Courtyard</h1>
           <a class="tour-jump" href="#dining-courtyard-build">Materials &amp; build <span aria-hidden="true">↓</span></a>
         </header>
         <div class="tour-screen">
-          <video data-film-video data-copy="dining-courtyard-film" width="1112" height="834" muted playsinline preload="none" aria-label="Move from the dining room past the pergola and olive tree to the curved stone bench."></video>
+          <video data-film-video data-copy="dining-courtyard-film" width="1920" height="1080" muted playsinline preload="none" aria-label="Travel from the kitchen into the dining courtyard, past the timber pergola and Mediterranean planting."></video>
         </div>
         <div class="tour-controls">
           <a class="scroll-cue" href="#dining-courtyard-build"><span class="cue-arrow" aria-hidden="true">↓</span> Design details</a>
           <label><span class="sr-only">The Dining Courtyard film position</span><input data-film-range type="range" min="0" max="1000" value="0" aria-valuetext="Start of film"></label>
-          <button data-film-play type="button">Play 20 sec <span aria-hidden="true">▶</span></button>
+          <button data-film-play type="button">Play</button>
         </div>
       </div>
     </section>
     <article id="dining-courtyard-build" class="tour-notes bounds" aria-labelledby="dining-courtyard-design">
+      <nav class="tour-detail-nav" aria-label="Garden details navigation"><a class="tour-back" href="#gardens">← All gardens</a><a class="tour-jump" href="#dining-courtyard">Watch walkthrough ↑</a></nav>
       <p class="tour-project-name">The Dining Courtyard</p>
       <h2 id="dining-courtyard-design" tabindex="-1">The design</h2>
       <p class="tour-lead">The dining table sits just outside the kitchen doors, where pergola slats cast long bands of shade. A curved path slips past the olive tree and opens into a second, quieter gathering space around a built-in bench.</p>
       <section class="design-keyframes" aria-labelledby="dining-courtyard-keyframes">
         <h3 id="dining-courtyard-keyframes">Dining Courtyard keyframes</h3>
         <div class="keyframe-grid">
-          <figure><img data-defer-src="assets/dining-courtyard-keyframe-1.webp" width="672" height="378" loading="lazy" decoding="async" alt="A shaded living room opens onto a sunlit courtyard with an olive tree."><figcaption><strong>The view from indoors</strong><p>The open doorway frames the olive tree and gives the walk into the courtyard a clear destination.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/dining-courtyard-keyframe-2.webp" width="672" height="378" loading="lazy" decoding="async" alt="The doorway opens onto stone paving beside the timber dining table."><figcaption><strong>Across the threshold</strong><p>Pale paving connects the doorway to the outdoor table, with room to pass beside the chairs.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/dining-courtyard-keyframe-3.webp" width="672" height="378" loading="lazy" decoding="async" alt="Slatted pergola beams shade the table at the left of the courtyard."><figcaption><strong>Under the pergola</strong><p>Timber slats cast bands of shade over the table and mark the edge of the dining space.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/dining-courtyard-keyframe-4.webp" width="672" height="378" loading="lazy" decoding="async" alt="A curved path passes an olive trunk, ornamental grasses and purple flowers."><figcaption><strong>Around the olive</strong><p>The path bends around the trunk. Low planting along the inside of the curve leaves the stone bench in view.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/dining-courtyard-keyframe-5.webp" width="672" height="378" loading="lazy" decoding="async" alt="A pale cushioned seat curves along the paving with the pergola beyond."><figcaption><strong>The seating circle</strong><p>The curved stone seat turns conversation inward and gives a view back toward the dining terrace.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/dining-courtyard-keyframe-6.webp" width="672" height="378" loading="lazy" decoding="async" alt="The dining terrace and rounded seating court seen from above."><figcaption><strong>The courtyard plan</strong><p>The elevated view shows how the path links two gathering places around the same tree.</p></figcaption></figure>
+          <figure><img src="assets/cce00e930da3.webp" width="672" height="378" loading="lazy" decoding="async" alt="A shaded living room opens onto a sunlit courtyard with an olive tree."><figcaption><strong>The view from indoors</strong><p>The open doorway frames the olive tree and gives the walk into the courtyard a clear destination.</p></figcaption></figure>
+          <figure><img src="assets/3ef42328e170.webp" width="672" height="378" loading="lazy" decoding="async" alt="The doorway opens onto stone paving beside the timber dining table."><figcaption><strong>Across the threshold</strong><p>Pale paving connects the doorway to the outdoor table, with room to pass beside the chairs.</p></figcaption></figure>
+          <figure><img src="assets/05b2f04a3773.webp" width="672" height="378" loading="lazy" decoding="async" alt="Slatted pergola beams shade the table at the left of the courtyard."><figcaption><strong>Under the pergola</strong><p>Timber slats cast bands of shade over the table and mark the edge of the dining space.</p></figcaption></figure>
+          <figure><img src="assets/203c66ee256b.webp" width="672" height="378" loading="lazy" decoding="async" alt="A curved path passes an olive trunk, ornamental grasses and purple flowers."><figcaption><strong>Around the olive</strong><p>The path bends around the trunk. Low planting along the inside of the curve leaves the stone bench in view.</p></figcaption></figure>
+          <figure><img src="assets/56b3479c17d8.webp" width="672" height="378" loading="lazy" decoding="async" alt="A pale cushioned seat curves along the paving with the pergola beyond."><figcaption><strong>The seating circle</strong><p>The curved stone seat turns conversation inward and gives a view back toward the dining terrace.</p></figcaption></figure>
+          <figure><img src="assets/f82ae8de179d.webp" width="672" height="378" loading="lazy" decoding="async" alt="The dining terrace and rounded seating court seen from above."><figcaption><strong>The courtyard plan</strong><p>The elevated view shows how the path links two gathering places around the same tree.</p></figcaption></figure>
         </div>
       </section>
       <div class="tour-columns">
@@ -254,46 +1279,47 @@
     </article>
   </main>
   <main class="garden-tour" id="forest-house" hidden aria-labelledby="forest-house-title">
-    <section class="tour-track" data-scroll-film aria-label="The Forest House film">
+    <section class="tour-track" data-scroll-film data-house-scroll aria-label="The Forest House film">
       <div class="tour-pin" data-pin>
         <header class="tour-head">
-          <a class="tour-back" href="#gardens"><span aria-hidden="true">←</span> All gardens</a>
+          <div class="tour-home-links"><a class="home-button" href="/">Home</a><a class="tour-back" href="#gardens"><span aria-hidden="true">←</span> All gardens</a></div>
           <h1 id="forest-house-title" tabindex="-1">The Forest House</h1>
           <a class="tour-jump" href="#forest-house-build">Materials &amp; build <span aria-hidden="true">↓</span></a>
         </header>
         <div class="tour-screen">
-          <video data-film-video data-copy="forest-house-film" width="1280" height="720" muted playsinline preload="none" aria-label="Rise from the cedar house over a woodland lawn and reflecting pond."></video>
+          <video data-film-video data-copy="forest-house-film" width="1920" height="1080" muted playsinline preload="none" aria-label="Travel from inside the cedar house through the woodland garden and reflecting pond."></video>
         </div>
         <div class="tour-controls">
           <a class="scroll-cue" href="#forest-house-build"><span class="cue-arrow" aria-hidden="true">↓</span> Design details</a>
           <label><span class="sr-only">The Forest House film position</span><input data-film-range type="range" min="0" max="1000" value="0" aria-valuetext="Start of film"></label>
-          <button data-film-play type="button">Play 20 sec <span aria-hidden="true">▶</span></button>
+          <button data-film-play type="button">Play</button>
         </div>
       </div>
     </section>
     <article id="forest-house-build" class="tour-notes bounds" aria-labelledby="forest-house-design">
+      <nav class="tour-detail-nav" aria-label="Garden details navigation"><a class="tour-back" href="#gardens">← All gardens</a><a class="tour-jump" href="#forest-house">Watch walkthrough ↑</a></nav>
       <p class="tour-project-name">The Forest House</p>
       <h2 id="forest-house-design" tabindex="-1">The design</h2>
-      <p class="tour-lead">The view begins at the hearth and runs the length of a still reflecting pond. A rectangular lawn keeps the center open. At its edges, layered planting carries the eye from the low terrace to the taller woodland canopy.</p>
+      <p class="tour-lead">The view begins at the hearth and opens onto a gently curving lawn beside a still reflecting pond. Natural stone follows the winding shoreline, while a low timber bridge connects the planted banks. Layered planting carries the eye from the terrace to the taller woodland canopy.</p>
       <section class="design-keyframes" aria-labelledby="forest-house-keyframes">
         <h3 id="forest-house-keyframes">Forest House keyframes</h3>
         <div class="keyframe-grid">
-          <figure><img data-defer-src="assets/forest-house-keyframe-1.webp" width="672" height="378" loading="lazy" decoding="async" alt="A dark timber post frames the dining table and a pale fireplace."><figcaption><strong>The hearth</strong><p>The pale fireplace gives the eye a fixed point as the view moves back through the darker cedar interior.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/forest-house-keyframe-2.webp" width="672" height="378" loading="lazy" decoding="async" alt="Wide cedar ceiling beams span the living room and dining area."><figcaption><strong>The open living room</strong><p>The open span between timber posts gives the seating area an uninterrupted view out to the garden.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/forest-house-keyframe-3.webp" width="672" height="378" loading="lazy" decoding="async" alt="Gray terrace steps below the open cedar façade, with white flowers on the left."><figcaption><strong>The stone threshold</strong><p>Broad gray steps carry the line of the open doorway down to the lawn.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/forest-house-keyframe-4.webp" width="672" height="378" loading="lazy" decoding="async" alt="A bridge spans dark water between the mown lawn and red maple."><figcaption><strong>The pond crossing</strong><p>A low timber bridge crosses the narrow reflecting pond beside the red maple.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/forest-house-keyframe-5.webp" width="672" height="378" loading="lazy" decoding="async" alt="Ferns and clipped pines border a rectangular lawn and a long pond."><figcaption><strong>The woodland border</strong><p>Ferns and low pines soften the lawn edge, while the straight pond coping holds a clear line toward the house.</p></figcaption></figure>
-          <figure><img data-defer-src="assets/forest-house-keyframe-6.webp" width="672" height="378" loading="lazy" decoding="async" alt="An elevated view of the cedar house, central lawn, reflecting pond and surrounding trees."><figcaption><strong>The garden from above</strong><p>The lawn and pond run side by side. Taller trees enclose them while leaving the view to the house open.</p></figcaption></figure>
+          <figure><img src="assets/forest-house-view-1-v4.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="A pale fireplace and soft seating beneath the warm timber ceiling."><figcaption><strong>The hearth</strong><p>The pale fireplace gives the eye a fixed point as the view moves back through the darker cedar interior.</p></figcaption></figure>
+          <figure><img src="assets/forest-house-view-2-v4.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Wide cedar ceiling beams span the living room and dining area."><figcaption><strong>The open living room</strong><p>The open span between timber posts gives the seating area an uninterrupted view out to the garden.</p></figcaption></figure>
+          <figure><img src="assets/forest-house-view-3-v4.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="A broad gray stone terrace joins the open cedar façade to the garden lawn."><figcaption><strong>The stone threshold</strong><p>Broad gray paving carries the line of the open doorway out to the lawn.</p></figcaption></figure>
+          <figure><img src="assets/forest-house-view-4-v4.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="A low timber bridge crosses a curved reflecting pond beside the lawn and red maple."><figcaption><strong>The pond crossing</strong><p>A low timber bridge crosses the curved reflecting pond between fern-lined stone banks beside the red maple.</p></figcaption></figure>
+          <figure><img src="assets/forest-house-view-5-v4.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Ferns and white hydrangeas border a curving lawn and a winding, stone-edged pond."><figcaption><strong>The woodland border</strong><p>Ferns, hydrangeas and grasses soften the banks, while natural stone follows the pond's gently winding shoreline.</p></figcaption></figure>
+          <figure><img src="assets/forest-house-view-6-v4.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="An elevated view of the cedar house, curved lawn, winding pond and timber bridge within woodland planting."><figcaption><strong>The garden from above</strong><p>The lawn follows the pond's curves around the timber crossing. Taller trees enclose the garden while leaving the view to the house open.</p></figcaption></figure>
         </div>
       </section>
       <div class="tour-columns">
         <section><h3>Materials &amp; planting</h3><dl>
           <div><dt>Timber and paving</dt><dd>The exposed timber ceiling and dark wood exterior meet a terrace of large gray stone slabs. The paving carries the doorway line out to the lawn.</dd></div>
-          <div><dt>Water and stone</dt><dd>Straight stone coping defines a long, narrow pond. A crossing near the house connects the terrace to the planted bank, where larger boulders break up the straight edge.</dd></div>
+          <div><dt>Water and stone</dt><dd>Natural stone edges follow the pond's flowing curves, opening into a wider reflective pool beside the lawn. A low timber bridge spans the water between planted banks, with boulders, ferns and grasses softening the shoreline.</dd></div>
           <div><dt>Woodland planting</dt><dd>A red-leaved Japanese maple marks the terrace. Sculptural pines, white-flowering shrubs, ferns and fine grasses form layers beneath the taller trees.</dd></div>
         </dl></section>
         <section><h3>How it comes together</h3><ol>
-          <li>Align the pond and lawn with the main opening in the house. Set out the terrace, crossing and garden edges around the established trees.</li>
+          <li>Shape the curved pond and lawn around the view from the house. Set out the terrace, timber crossing and flowing garden edges around the established trees.</li>
           <li>Form the pond basin and plan its circulation, overflow and maintenance access. Fit the liner and coping, then complete the crossing and lay the terrace paving.</li>
           <li>Grade the lawn and place the boulders before planting. Anchor the beds with maples and pines, then fill the edges with shrubs, grasses and ferns to soften the transition into the woods.</li>
         </ol></section>
@@ -301,12 +1327,451 @@
       <button class="pill dark tour-brief" type="button" data-direction="The Forest House">Use this in my brief <span aria-hidden="true">↗</span></button>
     </article>
   </main>
-  <footer><div class="bounds footer-wrap"><a href="#top" aria-label="Century Landscapes home"><img data-defer-src="assets/wordmark.webp" width="192" height="65" alt="Century Landscapes"></a><p>© 2026 Century Landscapes</p><a class="footer-email" href="mailto:artur@momentum-tennis.com">artur@momentum-tennis.com</a><a class="backtop" href="#top">Back to top <span aria-hidden="true">↑</span></a></div></footer>
-  <dialog id="project-dialog" aria-labelledby="project-title"><button class="close" aria-label="Close project brief">×</button><div class="dialog-copy"><p class="eyebrow"><span class="rule"></span> Project planner</p><h2 id="project-title">Your outdoor space.</h2><p id="form-description">Tell us about your space. Your email app will open with a project inquiry addressed to <a href="mailto:artur@momentum-tennis.com">artur@momentum-tennis.com</a>.</p>
-    <form id="project-form"><div class="form-pair"><label>Your name<input name="name" autocomplete="name" required maxlength="100"></label><label>Project city<input name="city" autocomplete="address-level2" required maxlength="100"></label></div>
+  <section class="local-footer" aria-labelledby="local-footer-title">
+  <div class="local-footer-inner">
+    <div>
+      <h2 id="local-footer-title">Let&rsquo;s walk your yard together.</h2>
+      <p>Tell us what&rsquo;s bothering you about the space and what you&rsquo;d love to do there. We&rsquo;ll come out, look at the slope, the sun and the soil, and sketch a plan with you.</p>
+      <a class="pill" href="contact.html">Request a free quote</a>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul>
+        <li data-biz-wrap><a data-biz="phone" href="#"></a></li>
+        <li data-biz-wrap><a data-biz="email" href="#"></a></li>
+        <li data-biz-wrap><span data-biz="hours"></span></li>
+        <li data-biz-wrap><span data-biz="languages"></span></li>
+        <li><a href="contact.html">Quote request form</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Where we work</h3>
+      <ul>
+        <li data-biz-wrap><span data-biz="serviceArea">the South Bay and greater Bay Area</span></li>
+        <li>Front yards, backyards and complete landscapes</li>
+      </ul>
+    </div>
+    <div>
+      <h3>More</h3>
+      <ul>
+        <li><a href="before-and-after.html">Our work</a></li>
+        <li><a href="reviews.html">Client reviews</a></li>
+        <li><a href="work-details.html">Design previews</a></li>
+        <li><a href="yard-studio.html?portal=client">Client portal</a></li>
+        <li data-biz-wrap><a data-biz="yelp" data-biz-keep href="#">Yelp</a></li>
+        <li data-biz-wrap><a data-biz="instagram" data-biz-keep href="#">Instagram</a></li>
+        <li data-biz-wrap><a data-biz="google" data-biz-keep href="#">Google</a></li>
+      </ul>
+    </div>
+    <div class="local-footer-legal">
+      <span>&copy; 2026 GO Panorama Landscaping</span>
+      <span data-biz-wrap><span data-biz-standing>Licensed</span> · <span data-biz="license"></span></span>
+      
+    </div>
+  </div>
+</section>
+<footer><div class="bounds footer-wrap"><a href="#top" aria-label="GO PANORAMA LANDSCAPING home"><img src="assets/go-panorama-header-spaced.webp?v=go-panorama-uppercase-20261208" width="192" height="54" alt="GO PANORAMA LANDSCAPING"></a><p>© 2026 GO Panorama Landscaping</p><a class="footer-contact" href="contact.html">Contact us</a></div>
+    <div class="bounds footer-actions">
+      <a class="pill dark backtop" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+  <dialog id="project-dialog" aria-labelledby="project-title"><button class="close" aria-label="Close project brief">×</button><div class="dialog-copy"><p class="eyebrow"><span class="rule"></span> Project planner</p><h2 id="project-title">Your outdoor space.</h2><p id="form-description">Tell us about your space. You can take your brief to the <a href="contact.html">quote form</a> or download a copy.</p>
+    <form id="project-form"><div class="form-pair"><label>Your name<input name="name" autocomplete="name" required maxlength="80"></label><label>Project city<input name="city" autocomplete="address-level2" required maxlength="100"></label></div>
     <label>Design direction<select name="direction"><option>Open to ideas</option><option>The Terrace House</option><option>The Dining Courtyard</option><option>The Forest House</option></select></label>
     <label>What would you like to change?<textarea name="goals" required rows="3" maxlength="1500" placeholder="A shady place for dinner, a better path to the house…"></textarea></label>
-    <div class="inquiry-actions"><button type="submit" class="pill dark" id="brief-action">Open email draft <span aria-hidden="true">↗</span></button><button type="button" class="save-brief" id="save-brief">Download a copy</button></div><p class="form-status" role="status"></p></form>
+    <div class="inquiry-actions"><button type="submit" class="pill dark" id="brief-action">Continue to quote form <span aria-hidden="true">↗</span></button><button type="button" class="save-brief" id="save-brief">Download a copy</button></div><p class="form-status" role="status"></p></form>
   </div></dialog>
+<script src="assets/letter-endings.js"></script>
+<script src="assets/film-timing.js"></script>
+<script src="assets/film-source.js"></script>
+<script src="assets/approach-film.js"></script>
+<script src="assets/project-book-timing.js"></script>
+<script src="assets/project-book.js"></script>
+<script src="assets/scroll-films.js"></script>
+<script src="assets/garden-sequence-timing.js"></script>
+<script src="assets/garden-sequence.js"></script>
+<script>const select = (selector) => document.querySelector(selector);
+const all = (selector) => Array.from(document.querySelectorAll(selector));
+const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const compact = window.matchMedia("(max-width: 760px), (pointer: coarse)");
+const inlineFilms = window.matchMedia("(max-width:760px), (max-width:940px) and (max-height:510px)");
+const menuButton = select("#menu-toggle");
+const mobileNav = select("#mobile-nav");
+function toggleMenu(open) {
+  mobileNav.hidden = !open;
+  menuButton.setAttribute("aria-expanded", String(open));
+  menuButton.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+}
+menuButton.addEventListener("click", () => toggleMenu(mobileNav.hidden));
+mobileNav.addEventListener("click", () => toggleMenu(false));
+document.addEventListener("click", event => {
+  if (!mobileNav.hidden && !mobileNav.contains(event.target) && !menuButton.contains(event.target)) toggleMenu(false);
+});
+window.matchMedia("(min-width: 821px)").addEventListener("change", () => toggleMenu(false));
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && !mobileNav.hidden) {
+    toggleMenu(false);
+    menuButton.focus();
+  }
+});
+
+const hero = select(".hero");
+const shots = all(".reel-shot");
+const reelControl = select("#slide-motion");
+const shotCount = select(".count");
+const failedShots = new Set();
+let currentShot = 0;
+let autoReel = !motion.matches;
+let heroVisible = true;
+let loadTimer;
+let showingPhoto = false;
+const logoIntro = select("#logo-intro");
+const introMotion = select("#intro-motion");
+
+function showLogoIntro(visible) {
+  const restoreFocus = !visible && logoIntro.contains(document.activeElement);
+  logoIntro.classList.toggle("is-finished", !visible);
+  logoIntro.inert = !visible;
+  logoIntro.setAttribute("aria-hidden", String(!visible));
+  if (restoreFocus) select("#open-film").focus({preventScroll:true});
+}
+
+
+function prepareShot(index) {
+  const video = shots[index];
+  if (video.dataset.src) {
+    video.preload = "metadata";
+    video.src = video.dataset.src;
+    delete video.dataset.src;
+    video.load();
+  }
+  return video;
+}
+function mayPlayReel() {
+  return !select("#main").hidden && autoReel && !showingPhoto && (heroVisible || currentShot === 0 && !logoIntro.inert) &&
+    !document.hidden && !document.querySelector("dialog[open]");
+}
+function updateReelControl() {
+  const label = showingPhoto ? "Retry landscape reel" : (autoReel ? "Pause homepage reel" : "Play homepage reel");
+  introMotion.textContent = autoReel ? "Pause animation" : "Play animation";
+  reelControl.setAttribute("aria-label", label);
+  reelControl.querySelector("span").textContent = showingPhoto ? "↻" : (autoReel ? "Ⅱ" : "▶");
+}
+function showShot(index) {
+  const video = shots[index];
+  const start = Number(video.dataset.start || 0);
+  // Keep the finished logo visible until the incoming clip has decoded its chosen opening frame.
+  if (index !== currentShot || showingPhoto || (index > 0 &&
+      (video.readyState < 2 || video.seeking || video.currentTime < start - 1 / 30))) return;
+  if (!video.classList.contains("active")) {
+    hero.toggleAttribute("data-cut-from-logo", index > 0 && hero.dataset.film === "logo");
+  }
+  hero.dataset.film = "landscape";
+  if (index > 0) showLogoIntro(false);
+  shots.forEach((video, n) => video.classList.toggle("active", n === index));
+  select("#slide-caption").textContent = shots[index].dataset.title;
+  select("#slide-index").textContent = String(index + 1).padStart(2, "0");
+  shotCount.hidden = false;
+}
+function showGardenPhoto() {
+  window.clearTimeout(loadTimer);
+  showingPhoto = true;
+  showLogoIntro(false);
+  hero.setAttribute("data-reel-fallback", "");
+  hero.dataset.film = "landscape";
+  shots.forEach(video => {
+    video.pause();
+    video.classList.remove("active");
+  });
+  select("#slide-caption").textContent = "Garden inspiration";
+  shotCount.hidden = true;
+  updateReelControl();
+}
+function selectShot(index) {
+  window.clearTimeout(loadTimer);
+  shots[currentShot].pause();
+  showingPhoto = false;
+  hero.removeAttribute("data-reel-fallback");
+  currentShot = index;
+  showLogoIntro(index === 0);
+  const video = prepareShot(index);
+  const start = Number(video.dataset.start || 0);
+  if (video.readyState >= 1 && Math.abs(video.currentTime - start) > 1 / 30) video.currentTime = start;
+  showShot(index);
+  updateReelControl();
+  syncReel();
+}
+function stepShot(direction, landscapesOnly = false) {
+  const first = landscapesOnly ? 1 : 0;
+  const count = shots.length - first;
+  let index = currentShot;
+  for (let tries = 0; tries < count; tries++) {
+    index = first + (index - first + direction + count) % count;
+    if (!failedShots.has(index)) {
+      selectShot(index);
+      return;
+    }
+  }
+  showGardenPhoto();
+}
+function shotFailed(index) {
+  if (failedShots.has(index)) return;
+  failedShots.add(index);
+  if (index !== currentShot || showingPhoto) return;
+  if (index === 0) {
+    showLogoIntro(false);
+    stepShot(1, true);
+  } else {
+    stepShot(1, true);
+  }
+}
+function syncReel() {
+  window.clearTimeout(loadTimer);
+  const index = currentShot;
+  const video = shots[index];
+  if (!mayPlayReel()) {
+    video.pause();
+    return;
+  }
+  prepareShot(index);
+  video.playbackRate = Number(video.dataset.rate);
+  if (video.readyState < 3) loadTimer = window.setTimeout(() => shotFailed(index), 11000);
+  video.play().catch(error => {
+    if (index !== currentShot || error.name === "AbortError") return;
+    if (error.name === "NotAllowedError") {
+      window.clearTimeout(loadTimer);
+      if (index === 0) { showGardenPhoto(); return; }
+      autoReel = false;
+      updateReelControl();
+    } else {
+      shotFailed(index);
+    }
+  });
+}
+shots.forEach((video, index) => {
+  video.defaultPlaybackRate = Number(video.dataset.rate);
+  video.addEventListener("loadedmetadata", () => {
+    video.currentTime = Number(video.dataset.start || 0);
+    video.playbackRate = Number(video.dataset.rate);
+  });
+  video.addEventListener("loadeddata", () => showShot(index));
+  video.addEventListener("seeked", () => showShot(index));
+  video.addEventListener("playing", () => {
+    if (index !== currentShot || !mayPlayReel()) { video.pause(); return; }
+    window.clearTimeout(loadTimer);
+    showShot(index);
+    const next = index + 1 < shots.length ? index + 1 : 1;
+    // Prime the first landscape during the logo on phones as well as desktop.
+    if ((index === 0 || !compact.matches) && !failedShots.has(next)) prepareShot(next);
+  });
+  video.addEventListener("waiting", () => {
+    if (index !== currentShot || !mayPlayReel()) return;
+    window.clearTimeout(loadTimer);
+    loadTimer = window.setTimeout(() => shotFailed(index), 11000);
+  });
+  video.addEventListener("timeupdate", () => {
+    if (index === currentShot && mayPlayReel() && video.dataset.stop && video.currentTime >= Number(video.dataset.stop)) stepShot(1, true);
+  });
+  video.addEventListener("ended", () => {
+    if (index === currentShot) { if (index === 0) showLogoIntro(false); stepShot(1, true); }
+  });
+  video.addEventListener("error", () => shotFailed(index));
+});
+function retryShot(index) {
+  if (failedShots.delete(index) && shots[index].error) shots[index].load();
+}
+function retryLandscapes() {
+  for (let index = 1; index < shots.length; index++) retryShot(index);
+  autoReel = true;
+  selectShot(1);
+}
+reelControl.addEventListener("click", () => {
+  if (showingPhoto) { retryLandscapes(); return; }
+  autoReel = !autoReel;
+  if (autoReel) retryShot(currentShot);
+  updateReelControl();
+  syncReel();
+});
+introMotion.addEventListener("click", () => reelControl.click());
+select("#intro-skip").addEventListener("click", () => {
+  showLogoIntro(false);
+  autoReel = !motion.matches;
+  selectShot(1);
+});
+select(".slide-next").addEventListener("click", () => stepShot(1));
+select(".slide-prev").addEventListener("click", () => stepShot(-1));
+select("#open-film").addEventListener("click", () => {
+  retryShot(0);
+  autoReel = true;
+  selectShot(0);
+  logoIntro.scrollIntoView({block:"start",behavior:"instant"});
+});
+if ("IntersectionObserver" in window) {
+  new IntersectionObserver(([entry]) => {
+    if (currentShot === 0 && !logoIntro.inert && entry.boundingClientRect.bottom <= 0) {
+      selectShot(1);
+    }
+  }).observe(logoIntro);
+  new IntersectionObserver(([entry]) => {
+    heroVisible = entry.isIntersecting;
+    syncReel();
+  }).observe(hero);
+}
+document.addEventListener("visibilitychange", syncReel);
+window.addEventListener("online", () => { if (showingPhoto && !motion.matches) retryLandscapes(); });
+motion.addEventListener("change", () => {
+  if (motion.matches) { autoReel = false; if (!logoIntro.inert) showGardenPhoto(); }
+  updateReelControl();
+  syncReel();
+});
+all("dialog").forEach(dialog => {
+  dialog.addEventListener("close", syncReel);
+  dialog.addEventListener("toggle", syncReel);
+});
+all("dialog").forEach((dialog) => {
+  dialog.querySelector(".close").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", (event) => {
+    if (event.target !== dialog) return;
+    const box = dialog.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) {
+      dialog.close();
+    }
+  });
+});
+
+const projectDialog = select("#project-dialog");
+const form = select("#project-form");
+const status = select(".form-status");
+function openBrief(direction) {
+  toggleMenu(false);
+  status.textContent = "";
+  if (direction) form.elements.direction.value = direction;
+  projectDialog.showModal();
+  syncReel();
+  films.forEach(film => film.pause());
+  projectDialog.scrollTop = 0;
+}
+all(".start-project").forEach((button) => button.addEventListener("click", () => openBrief()));
+
+function projectDescription() {
+  const values = new FormData(form);
+  return [
+    "Project city: " + values.get("city").trim(),
+    "Design direction: " + values.get("direction"), "",
+    "Project goals", values.get("goals").trim()
+  ].join("\n");
+}
+function validateBrief() {
+  for (const name of ["name", "city", "goals"]) {
+    const input = form.elements.namedItem(name);
+    input.value = input.value.trim();
+  }
+  return form.reportValidity();
+}
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  if (!validateBrief()) return;
+  try {
+    sessionStorage.setItem("century-quote-brief", JSON.stringify({
+      name: form.elements.name.value,
+      description: projectDescription()
+    }));
+  } catch {
+    status.textContent = "Your browser couldn’t carry your brief over. Download a copy, then open the quote form above.";
+    return;
+  }
+  window.location.assign("contact.html?brief=1");
+});
+select("#save-brief").addEventListener("click", () => {
+  if (!validateBrief()) return;
+  const brief = ["GO Panorama Landscaping", "Residential landscape project brief", "",
+    "Name: " + form.elements.name.value, projectDescription()].join("\n");
+  const file = URL.createObjectURL(new Blob([brief], {type: "text/plain;charset=utf-8"}));
+  const download = document.createElement("a");
+  download.href = file;
+  download.download = "GO-Panorama-Landscaping-Project-Brief.txt";
+  document.body.append(download);
+  download.click();
+  download.remove();
+  window.setTimeout(() => URL.revokeObjectURL(file), 30000);
+  status.textContent = "Your brief is ready to share. A copy has been prepared for download.";
+});
+
+// The shared controller coordinates autoplay, manual scrolling and endings.
+function setupScrollFilm(section) {
+  return section.hasAttribute("data-garden-sequence") ? createGardenSequence(section, {motion, compact}) : createScrollFilm(section, {motion, compact});
+}
+
+const home = select("#main");
+const mast = select(".mast");
+const skip = select(".skip");
+const backTop = select(".backtop");
+const homeTitle = document.title;
+const tourPages = all(".garden-tour");
+const requestedTour = () => tourPages.find(page =>
+  window.location.hash === "#" + page.id || window.location.hash === "#" + page.id + "-build");
+home.hidden = Boolean(requestedTour());
+const films = new Map(all("[data-scroll-film]").map(section =>
+  [section, setupScrollFilm(section)]));
+let activeTour = null;
+
+function routeGarden() {
+  const page = requestedTour();
+  if (!page && !activeTour) return;
+  const previous = activeTour;
+  const changed = page !== previous;
+  if (previous && changed) films.get(previous.querySelector("[data-scroll-film]")).pause();
+  activeTour = page || null;
+  home.hidden = mast.hidden = Boolean(page);
+  tourPages.forEach(tour => { tour.hidden = tour !== page; });
+  skip.setAttribute("href", page ? "#" + page.id + "-build" : "#main");
+  skip.textContent = page ? "Skip to materials and build" : "Skip to content";
+  backTop.setAttribute("href", page ? "#" + page.id : "#top");
+  syncReel();
+  if (page) {
+    home.querySelectorAll("[data-scroll-film]").forEach(section => films.get(section).pause());
+    const heading = page.querySelector("h1");
+    document.title = heading.textContent + " | GO Panorama Landscaping";
+    if (changed) {
+      films.get(page.querySelector("[data-scroll-film]")).open();
+    }
+    if (window.location.hash.endsWith("-build")) {
+      page.querySelector(".tour-notes").scrollIntoView({behavior:"instant"});
+      page.querySelector(".tour-notes h2").focus({preventScroll:true});
+    } else {
+      window.scrollTo({top:0,behavior:"instant"});
+      heading.focus({preventScroll:true});
+    }
+  } else {
+    document.title = homeTitle;
+    const hash = window.location.hash.slice(1);
+    const target = document.getElementById(hash) || select("#gardens");
+    if (target.id === "gardens") {
+      const link = document.getElementById(previous.id + "-card");
+      films.get(select("#gardens")).goTo(link.closest("[data-garden-scene]").id);
+      link.focus({preventScroll:true});
+    } else target.scrollIntoView({behavior:"instant"});
+  }
+}
+
+tourPages.forEach(page => {
+  const brief = page.querySelector(".tour-brief");
+  brief.addEventListener("click", () => openBrief(brief.dataset.direction));
+});
+window.addEventListener("hashchange", routeGarden);
+if (motion.matches) showGardenPhoto();
+else if (location.hash && location.hash !== "#top") { showLogoIntro(false); selectShot(1); }
+else showLogoIntro(true);
+routeGarden();
+updateReelControl();
+syncReel();
+</script>
+<script>
+// Play the logo film once per visit; later page loads go straight to the landscapes.
+try {
+  if (sessionStorage.getItem("gp-intro-seen")) document.getElementById("intro-skip")?.click();
+  else sessionStorage.setItem("gp-intro-seen", "1");
+} catch {}
+</script>
 </body>
 </html>
