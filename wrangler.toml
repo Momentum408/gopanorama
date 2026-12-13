@@ -1,0 +1,10 @@
+# Cloudflare Pages settings for century-landscapes.com
+name = "gopanorama"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"
+
+# Quote requests are saved here (see functions/api/yard-quotes.js).
+[[d1_databases]]
+binding = "DB"
+database_name = "gopanorama-quotes"
+database_id = "a134d591-cedb-48d0-9d6a-e8435a127f00"
