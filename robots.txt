@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /yard-studio.html?portal=admin
+Disallow: /api/
+
+Sitemap: https://century-landscapes.com/sitemap.xml
