@@ -1,0 +1,42 @@
+/* The intro film's tree-in-G mark, set into the open side of two section headings. */
+.section-emblem {
+  display: block;
+  width: clamp(66px, 6.3vw, 90px);
+  height: auto;
+  aspect-ratio: 1;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  opacity: .40;
+  transition: opacity .45s ease-out;
+}
+.services-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.services-heading .section-emblem {
+  order: 1;
+  margin-top: 22px;
+  filter: invert(1);
+  mix-blend-mode: screen;
+  opacity: .54;
+}
+.faq-heading .section-emblem {
+  width: clamp(52px, 4.6vw, 68px);
+  margin-top: 20px;
+}
+.section-emblem.awaiting-reveal { opacity: 0; }
+
+@media (max-width: 620px) {
+  .services-heading { display: block; }
+  .services-heading .section-emblem {
+    float: right;
+    width: clamp(48px, 15vw, 70px);
+    margin: 19px 0 6px 14px;
+  }
+  .services-heading > p:last-child { clear: both; }
+  .faq-heading .section-emblem { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .section-emblem { transition: none; }
+}
